@@ -1,0 +1,937 @@
+{
+  "seed": 42,
+  "datasets": {
+    "claimreview": {
+      "role": "train",
+      "source": "claimreview",
+      "rows": 100991,
+      "empty_text": 936,
+      "labels": {
+        "fake": 51940,
+        "unlabelled": 47156,
+        "real": 1895
+      },
+      "languages": {
+        "en": 68374,
+        "other": 27511,
+        "hi": 5051,
+        "mr": 55
+      },
+      "exact_duplicate_rows": 2505,
+      "near_duplicate_rows": 2120,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 2,
+      "by_group": {
+        "real": {
+          "n": 1895,
+          "words_p10_p50_p90": [
+            7,
+            15,
+            28
+          ],
+          "devanagari_pct": 0.3,
+          "url_pct": 0.3,
+          "handle_or_hashtag_pct": 0.6,
+          "debunk_word_pct": 0.8,
+          "debunk_prefix_pct": 1.1,
+          "all_caps_word_pct": 8.8,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 51940,
+          "words_p10_p50_p90": [
+            7,
+            13,
+            26
+          ],
+          "devanagari_pct": 9.2,
+          "url_pct": 0.2,
+          "handle_or_hashtag_pct": 1.3,
+          "debunk_word_pct": 4.3,
+          "debunk_prefix_pct": 4.1,
+          "all_caps_word_pct": 6.9,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.1
+        }
+      },
+      "style_only_auc": 0.68,
+      "top_words": {
+        "fake": [
+          "video",
+          "shows",
+          "image",
+          "ங",
+          "వ",
+          "के",
+          "में",
+          "muslim"
+        ],
+        "real": [
+          "wisconsin",
+          "kenyan",
+          "than",
+          "true",
+          "year",
+          "crore",
+          "2018",
+          "40"
+        ]
+      },
+      "origin_purity": {
+        "purity": 0.969,
+        "coverage_pct": 99.2,
+        "n_origins": 54
+      },
+      "top_origins": {
+        "fake": {
+          "factly.in": 12219,
+          "politifact.com": 6045,
+          "youturn.in": 3342,
+          "en.youturn.in": 2986,
+          "factcrescendo.com": 2678
+        },
+        "real": {
+          "politifact.com": 621,
+          "youturn.in": 425,
+          "factly.in": 222,
+          "pesacheck.org": 170,
+          "fastcheck.cl": 161
+        }
+      }
+    },
+    "constraint_hi": {
+      "role": "train",
+      "source": "constraint_hi",
+      "rows": 8192,
+      "empty_text": 0,
+      "labels": {
+        "real": 4358,
+        "unlabelled": 2196,
+        "fake": 1638
+      },
+      "languages": {
+        "hi": 8192
+      },
+      "exact_duplicate_rows": 24,
+      "near_duplicate_rows": 103,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 4358,
+          "words_p10_p50_p90": [
+            14,
+            22,
+            47
+          ],
+          "devanagari_pct": 86.7,
+          "url_pct": 83.8,
+          "handle_or_hashtag_pct": 71.7,
+          "debunk_word_pct": 2.5,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 8.8,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 1638,
+          "words_p10_p50_p90": [
+            12,
+            28,
+            62
+          ],
+          "devanagari_pct": 99.0,
+          "url_pct": 1.8,
+          "handle_or_hashtag_pct": 18.6,
+          "debunk_word_pct": 9.5,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 2.6,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.964,
+      "top_words": {
+        "fake": [
+          "है",
+          "यह",
+          "कोरोनावायरस",
+          "मुस्लिम",
+          "एक",
+          "वीडियो",
+          "तस्वीर",
+          "मोदी"
+        ],
+        "real": [
+          "co",
+          "t",
+          "https",
+          "policemedianews",
+          "uppolice",
+          "incindia",
+          "श्री",
+          "मामला"
+        ]
+      },
+      "origin_purity": null,
+      "top_origins": {}
+    },
+    "bsakash_real": {
+      "role": "train",
+      "source": "bsakash_hi",
+      "rows": 6158,
+      "empty_text": 1,
+      "labels": {
+        "real": 6158
+      },
+      "languages": {
+        "hi": 6158
+      },
+      "exact_duplicate_rows": 978,
+      "near_duplicate_rows": 985,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 6158,
+          "words_p10_p50_p90": [
+            14,
+            18,
+            23
+          ],
+          "devanagari_pct": 99.3,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.1,
+          "debunk_word_pct": 5.0,
+          "debunk_prefix_pct": 0.1,
+          "all_caps_word_pct": 6.2,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": null,
+      "top_words": null,
+      "origin_purity": {
+        "purity": 1.0,
+        "coverage_pct": 100.0,
+        "n_origins": 4
+      },
+      "top_origins": {
+        "real": {
+          "hindi.asianetnews.com": 3299,
+          "hindi.oneindia.com": 1196,
+          "bhaskar.com": 1013,
+          "aajtak.in": 648
+        }
+      }
+    },
+    "constraint_en": {
+      "role": "train",
+      "source": "constraint_en",
+      "rows": 10700,
+      "empty_text": 0,
+      "labels": {
+        "real": 5600,
+        "fake": 5100
+      },
+      "languages": {
+        "en": 10700
+      },
+      "exact_duplicate_rows": 1,
+      "near_duplicate_rows": 290,
+      "replacement_char_rows": 304,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 5600,
+          "words_p10_p50_p90": [
+            16,
+            32,
+            45
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 69.4,
+          "handle_or_hashtag_pct": 59.3,
+          "debunk_word_pct": 0.7,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 33.9,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 5100,
+          "words_p10_p50_p90": [
+            9,
+            17,
+            40
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 32.2,
+          "handle_or_hashtag_pct": 23.7,
+          "debunk_word_pct": 6.1,
+          "debunk_prefix_pct": 0.5,
+          "all_caps_word_pct": 35.4,
+          "broken_char_pct": 6.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.859,
+      "top_words": {
+        "fake": [
+          "coronavirus",
+          "19",
+          "news",
+          "trump",
+          "corona",
+          "coronavirusfacts",
+          "fact",
+          "virus"
+        ],
+        "real": [
+          "rt",
+          "co",
+          "https",
+          "covid19",
+          "alexismadrigal",
+          "drtedros",
+          "indiafightscorona",
+          "t"
+        ]
+      },
+      "origin_purity": null,
+      "top_origins": {}
+    },
+    "ifnd": {
+      "role": "train",
+      "source": "ifnd",
+      "rows": 56714,
+      "empty_text": 0,
+      "labels": {
+        "real": 37800,
+        "fake": 18914
+      },
+      "languages": {
+        "en": 56714
+      },
+      "exact_duplicate_rows": 5604,
+      "near_duplicate_rows": 8274,
+      "replacement_char_rows": 18775,
+      "same_text_both_labels": 535,
+      "by_group": {
+        "real": {
+          "n": 37800,
+          "words_p10_p50_p90": [
+            8,
+            12,
+            16
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.1,
+          "debunk_word_pct": 0.6,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 10.8,
+          "broken_char_pct": 38.6,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 18914,
+          "words_p10_p50_p90": [
+            10,
+            13,
+            25
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.3,
+          "debunk_word_pct": 63.1,
+          "debunk_prefix_pct": 37.9,
+          "all_caps_word_pct": 9.8,
+          "broken_char_pct": 22.1,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.862,
+      "top_words": {
+        "fake": [
+          "fact",
+          "fake",
+          "did",
+          "check",
+          "video",
+          "viral",
+          "not",
+          "shared"
+        ],
+        "real": [
+          "says",
+          "sc",
+          "to",
+          "covid",
+          "dies",
+          "year",
+          "why",
+          "for"
+        ]
+      },
+      "origin_purity": {
+        "purity": 0.985,
+        "coverage_pct": 100.0,
+        "n_origins": 27
+      },
+      "top_origins": {
+        "fake": {
+          "AUGMENT": 11321,
+          "NEWSMOBILE": 2190,
+          "INDIATODAY": 1606,
+          "BOOMLIVE": 806,
+          "ONEINDIA": 549
+        },
+        "real": {
+          "TRIBUNEINDIA": 11832,
+          "THEPRINT": 8238,
+          "THESTATESMAN": 7202,
+          "THESTATEMAN": 4048,
+          "INDIANEXPRESS": 3983
+        }
+      }
+    },
+    "liar2": {
+      "role": "test",
+      "source": "liar2",
+      "rows": 22962,
+      "empty_text": 0,
+      "labels": {
+        "fake": 9636,
+        "unlabelled": 7312,
+        "real": 6014
+      },
+      "languages": {
+        "en": 22962
+      },
+      "exact_duplicate_rows": 34,
+      "near_duplicate_rows": 40,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 6014,
+          "words_p10_p50_p90": [
+            10,
+            17,
+            29
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.6,
+          "debunk_word_pct": 0.2,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 3.0,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 9636,
+          "words_p10_p50_p90": [
+            8,
+            15,
+            26
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.4,
+          "debunk_word_pct": 1.3,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 8.4,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.678,
+      "top_words": {
+        "fake": [
+          "biden",
+          "shows",
+          "covid",
+          "vaccine",
+          "tweeted",
+          "ballots",
+          "video",
+          "arrested"
+        ],
+        "real": [
+          "percent",
+          "than",
+          "since",
+          "half",
+          "mccain",
+          "average",
+          "romney",
+          "ranks"
+        ]
+      },
+      "origin_purity": null,
+      "top_origins": {}
+    },
+    "xfact_hi": {
+      "role": "test",
+      "source": "xfact",
+      "rows": 1508,
+      "empty_text": 0,
+      "labels": {
+        "fake": 1159,
+        "unlabelled": 349
+      },
+      "languages": {
+        "hi": 1508
+      },
+      "exact_duplicate_rows": 0,
+      "near_duplicate_rows": 0,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "fake": {
+          "n": 1159,
+          "words_p10_p50_p90": [
+            9,
+            15,
+            25
+          ],
+          "devanagari_pct": 99.7,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.0,
+          "debunk_word_pct": 4.2,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 1.2,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": null,
+      "top_words": null,
+      "origin_purity": {
+        "purity": 1.0,
+        "coverage_pct": 100.0,
+        "n_origins": 2
+      },
+      "top_origins": {
+        "fake": {
+          "aajtak.in": 969,
+          "hindi.newschecker.in": 190
+        }
+      }
+    },
+    "isot": {
+      "role": "test",
+      "source": "isot",
+      "rows": 44898,
+      "empty_text": 715,
+      "labels": {
+        "fake": 23481,
+        "real": 21417
+      },
+      "languages": {
+        "en": 44898
+      },
+      "exact_duplicate_rows": 6252,
+      "near_duplicate_rows": 5868,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 21417,
+          "words_p10_p50_p90": [
+            80,
+            359,
+            775
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 0.2,
+          "handle_or_hashtag_pct": 1.9,
+          "debunk_word_pct": 4.4,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 94.8,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 23481,
+          "words_p10_p50_p90": [
+            82,
+            363,
+            709
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 14.3,
+          "handle_or_hashtag_pct": 29.2,
+          "debunk_word_pct": 13.2,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 48.8,
+          "broken_char_pct": 0.0,
+          "empty_pct": 2.7
+        }
+      },
+      "style_only_auc": 0.97,
+      "top_words": {
+        "fake": [
+          "via",
+          "read",
+          "image",
+          "t",
+          "featured",
+          "this",
+          "just",
+          "com"
+        ],
+        "real": [
+          "reuters",
+          "said",
+          "u",
+          "washington",
+          "on",
+          "wednesday",
+          "thursday",
+          "tuesday"
+        ]
+      },
+      "origin_purity": {
+        "purity": 1.0,
+        "coverage_pct": 100.0,
+        "n_origins": 8
+      },
+      "top_origins": {
+        "fake": {
+          "News": 9050,
+          "politics": 6841,
+          "left-news": 4459,
+          "Government News": 1570,
+          "US_News": 783
+        },
+        "real": {
+          "politicsNews": 11272,
+          "worldnews": 10145
+        }
+      }
+    },
+    "bsakash_fake": {
+      "role": "evidence",
+      "source": "bsakash_hi",
+      "rows": 6487,
+      "empty_text": 0,
+      "labels": {
+        "fake": 6487
+      },
+      "languages": {
+        "hi": 6487
+      },
+      "exact_duplicate_rows": 2986,
+      "near_duplicate_rows": 2987,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "fake": {
+          "n": 6487,
+          "words_p10_p50_p90": [
+            12,
+            16,
+            22
+          ],
+          "devanagari_pct": 96.7,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.0,
+          "debunk_word_pct": 87.7,
+          "debunk_prefix_pct": 71.4,
+          "all_caps_word_pct": 2.8,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": null,
+      "top_words": null,
+      "origin_purity": {
+        "purity": 1.0,
+        "coverage_pct": 100.0,
+        "n_origins": 8
+      },
+      "top_origins": {
+        "fake": {
+          "vishvasnews.com": 2999,
+          "aajtak.in": 1369,
+          "hindi.boomlive.in": 1223,
+          "hindi.asianetnews.com": 737,
+          "hindi.oneindia.com": 78
+        }
+      }
+    },
+    "llamalens_hi": {
+      "role": "evidence",
+      "source": "llamalens_hi",
+      "rows": 2743,
+      "empty_text": 0,
+      "labels": {
+        "fake": 1481,
+        "real": 1262
+      },
+      "languages": {
+        "hi": 2743
+      },
+      "exact_duplicate_rows": 0,
+      "near_duplicate_rows": 0,
+      "replacement_char_rows": 1,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 1262,
+          "words_p10_p50_p90": [
+            303,
+            539,
+            1370
+          ],
+          "devanagari_pct": 100.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 4.6,
+          "debunk_word_pct": 45.6,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 0.2,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 1481,
+          "words_p10_p50_p90": [
+            421,
+            651,
+            1178
+          ],
+          "devanagari_pct": 99.7,
+          "url_pct": 1.8,
+          "handle_or_hashtag_pct": 39.8,
+          "debunk_word_pct": 98.6,
+          "debunk_prefix_pct": 2.6,
+          "all_caps_word_pct": 16.9,
+          "broken_char_pct": 0.1,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.926,
+      "top_words": {
+        "fake": [
+          "वायरल",
+          "वीडियो",
+          "बूम",
+          "पोस्ट",
+          "फर्जी",
+          "तस्वीर",
+          "दावे",
+          "सच"
+        ],
+        "real": [
+          "राशि",
+          "कॉन्ग्रेस",
+          "वहीं",
+          "मामले",
+          "अगर",
+          "भाजपा",
+          "उन्होंने",
+          "आज"
+        ]
+      },
+      "origin_purity": null,
+      "top_origins": {}
+    },
+    "zenodo_hi": {
+      "role": "evidence",
+      "source": "zenodo_hi",
+      "rows": 20593,
+      "empty_text": 0,
+      "labels": {
+        "real": 10300,
+        "fake": 10293
+      },
+      "languages": {
+        "hi": 20593
+      },
+      "exact_duplicate_rows": 5493,
+      "near_duplicate_rows": 5541,
+      "replacement_char_rows": 3,
+      "same_text_both_labels": 2,
+      "by_group": {
+        "real": {
+          "n": 10300,
+          "words_p10_p50_p90": [
+            253,
+            485,
+            1464
+          ],
+          "devanagari_pct": 100.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 2.8,
+          "debunk_word_pct": 39.7,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 0.7,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 10293,
+          "words_p10_p50_p90": [
+            336,
+            639,
+            1136
+          ],
+          "devanagari_pct": 99.8,
+          "url_pct": 3.1,
+          "handle_or_hashtag_pct": 37.6,
+          "debunk_word_pct": 95.5,
+          "debunk_prefix_pct": 2.3,
+          "all_caps_word_pct": 15.0,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.942,
+      "top_words": {
+        "fake": [
+          "वायरल",
+          "बूम",
+          "वीडियो",
+          "फर्जी",
+          "मीडिया",
+          "दावे",
+          "दावा",
+          "तस्वीर"
+        ],
+        "real": [
+          "कॉन्ग्रेस",
+          "वहीं",
+          "बता",
+          "दें",
+          "प्रतिशत",
+          "कहा",
+          "ही",
+          "तो"
+        ]
+      },
+      "origin_purity": null,
+      "top_origins": {}
+    },
+    "bfnk": {
+      "role": "evidence",
+      "source": "bfnk",
+      "rows": 4192,
+      "empty_text": 0,
+      "labels": {
+        "unlabelled": 4192
+      },
+      "languages": {
+        "hi": 4192
+      },
+      "exact_duplicate_rows": 187,
+      "near_duplicate_rows": 187,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "False": {
+          "n": 1750,
+          "words_p10_p50_p90": [
+            13,
+            16,
+            19
+          ],
+          "devanagari_pct": 99.9,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.1,
+          "debunk_word_pct": 62.9,
+          "debunk_prefix_pct": 19.6,
+          "all_caps_word_pct": 4.3,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "True": {
+          "n": 2442,
+          "words_p10_p50_p90": [
+            13,
+            16,
+            19
+          ],
+          "devanagari_pct": 100.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.1,
+          "debunk_word_pct": 61.0,
+          "debunk_prefix_pct": 19.2,
+          "all_caps_word_pct": 2.9,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": null,
+      "top_words": null,
+      "origin_purity": null,
+      "top_origins": {}
+    }
+  },
+  "overlap_between_datasets": [
+    {
+      "a": "claimreview",
+      "b": "liar2",
+      "shared_texts": 4762,
+      "where": {
+        "claimreview": {
+          "politifact.com": 4761,
+          "factstream.co": 52,
+          "factcheck.org": 39
+        }
+      }
+    },
+    {
+      "a": "constraint_en",
+      "b": "liar2",
+      "shared_texts": 392,
+      "where": {}
+    },
+    {
+      "a": "claimreview",
+      "b": "constraint_en",
+      "shared_texts": 365,
+      "where": {
+        "claimreview": {
+          "politifact.com": 309,
+          "factly.in": 29,
+          "factcheck.org": 16
+        }
+      }
+    },
+    {
+      "a": "claimreview",
+      "b": "constraint_hi",
+      "shared_texts": 2,
+      "where": {
+        "claimreview": {
+          "hindi.thequint.com": 1,
+          "vishvasnews.com": 1
+        }
+      }
+    },
+    {
+      "a": "constraint_hi",
+      "b": "xfact_hi",
+      "shared_texts": 1,
+      "where": {
+        "xfact_hi": {
+          "hindi.newschecker.in": 1
+        }
+      }
+    },
+    {
+      "a": "constraint_en",
+      "b": "ifnd",
+      "shared_texts": 1,
+      "where": {
+        "ifnd": {
+          "THESTATESMAN": 1
+        }
+      }
+    }
+  ]
+}

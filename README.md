@@ -5,7 +5,7 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 > This system estimates whether text resembles known misinformation.
 > It does **not** establish whether a claim is true.
 
-**Status:** Stage 0 (setup) complete. No model has been trained yet.
+**Status:** Stage 0 (setup) and Stage 1 (data audit) complete. No model has been trained yet.
 
 ## Setup (Windows, Python 3.12)
 
@@ -24,6 +24,15 @@ py -3.12 -m venv .venv
 
 The first run downloads the two pretrained models from Hugging Face.
 
+## Download and audit the data (Stage 1)
+
+```powershell
+.\.venv\Scripts\python.exe -I -m fnd.data.download   # about 500 MB, records SHA-256 fingerprints
+.\.venv\Scripts\python.exe -I -m fnd.audit           # writes reports/data_audit.md and .json
+```
+
+Results and what they mean: [docs/data_audit_findings.md](docs/data_audit_findings.md).
+
 ## Folders
 
 | Path | Contents |
@@ -32,4 +41,6 @@ The first run downloads the two pretrained models from Hugging Face.
 | `src/fnd/` | Project code |
 | `tests/` | Automated tests |
 | `reports/` | Saved metrics and figures |
-| `data/`, `models/` | Created by scripts, not committed |
+| `docs/` | Written findings for the report |
+| `data/raw/`, `models/` | Created by scripts, not committed (licences, size) |
+| `data/manifest.json` | Fingerprints of every downloaded file (committed) |

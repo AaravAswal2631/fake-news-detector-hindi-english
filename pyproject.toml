@@ -16,4 +16,5 @@ testpaths = ["tests"]
 markers = [
     "gpu: needs an NVIDIA GPU (skipped automatically if there is none)",
     "models: needs the pretrained models from Hugging Face",
+    "data: needs the downloaded datasets in data/raw (skipped automatically if missing)",
 ]

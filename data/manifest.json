@@ -1,0 +1,192 @@
+{
+  "claimreview": {
+    "claimreview.json": {
+      "url": "https://storage.googleapis.com/datacommons-feeds/claimreview/latest/data.json",
+      "bytes": 202097775,
+      "sha256": "cd186258e20c112206c770819636a7f206e3a8803f2fd1ac31fbe189c5b9e989",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": "Thu, 17 Dec 2026 22:40:42 GMT",
+      "pinned_version": false
+    }
+  },
+  "constraint_hi": {
+    "train.csv": {
+      "url": "https://raw.githubusercontent.com/mohit19014/Hindi-Hostility-Detection-CONSTRAINT-2021/fda938f4dc46a648d12d82c6dcdf5ef683281dc9/Dataset/train.csv",
+      "bytes": 2313496,
+      "sha256": "64a81d2e0830467135fcf410bc12d5c46ef1036ce147f38c5f8edc3149c8fd6e",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "valid.csv": {
+      "url": "https://raw.githubusercontent.com/mohit19014/Hindi-Hostility-Detection-CONSTRAINT-2021/fda938f4dc46a648d12d82c6dcdf5ef683281dc9/Dataset/valid.csv",
+      "bytes": 328802,
+      "sha256": "c76c6fcd2f0aa7697fa0389e58f36e9614a38a8e17f9005fb16bda3ff54caaa8",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "test.csv": {
+      "url": "https://raw.githubusercontent.com/mohit19014/Hindi-Hostility-Detection-CONSTRAINT-2021/fda938f4dc46a648d12d82c6dcdf5ef683281dc9/Dataset/test.csv",
+      "bytes": 655858,
+      "sha256": "e95c61da0b4b4adeb3d0ec6c5a65fe28ece8dc5fb660b03a452f3c2e72adf5d7",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    }
+  },
+  "bsakash_hi": {
+    "authentic.xlsx": {
+      "url": "https://raw.githubusercontent.com/BSAkash/Hindi-Fake-News-Detection-Dataset/e297b4b3b98c15f2a6ea7f72840668f1341e611a/authentic.xlsx",
+      "bytes": 7250927,
+      "sha256": "beb9dfd2b09ada1ada698a43a642219395ec50460fec8d7e3f706e50eeae1063",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "fake.xlsx": {
+      "url": "https://raw.githubusercontent.com/BSAkash/Hindi-Fake-News-Detection-Dataset/e297b4b3b98c15f2a6ea7f72840668f1341e611a/fake.xlsx",
+      "bytes": 3204084,
+      "sha256": "f416762b6de9137d1d92d5e9cc8093d2a56aa4a0dc97332713551d5070b74657",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    }
+  },
+  "constraint_en": {
+    "Constraint_Train.csv": {
+      "url": "https://raw.githubusercontent.com/diptamath/covid_fake_news/030deba36d118c124709fd72d7d5f14c7bc69053/data/Constraint_Train.csv",
+      "bytes": 1253562,
+      "sha256": "441f3985bb76eb69d1e488cf292f80add96c4dddfa43ba7c060889607837ddce",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "Constraint_Val.csv": {
+      "url": "https://raw.githubusercontent.com/diptamath/covid_fake_news/030deba36d118c124709fd72d7d5f14c7bc69053/data/Constraint_Val.csv",
+      "bytes": 412789,
+      "sha256": "c610931d0641fe1d9b9495c453f99ae7aa45bf294c7db6333ec84ecebb0b6c3c",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "english_test_with_labels.csv": {
+      "url": "https://raw.githubusercontent.com/diptamath/covid_fake_news/030deba36d118c124709fd72d7d5f14c7bc69053/data/english_test_with_labels.csv",
+      "bytes": 424950,
+      "sha256": "7152fc681884a22013218c5dd9a73c6fd99d4b084705723e1e49d18c97ca8281",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    }
+  },
+  "ifnd": {
+    "IFND.csv": {
+      "url": "https://huggingface.co/datasets/rathore11/IndianNews/resolve/6e49442a3030fb804b2267a60b1553738859fdbf/IFND.csv",
+      "bytes": 11674892,
+      "sha256": "3728c7b785ea93c9dadcc61a4c549c0eddd71a5fb6a1a31be08b5235ee4f5bfa",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    }
+  },
+  "liar2": {
+    "train.csv": {
+      "url": "https://huggingface.co/datasets/chengxuphd/liar2/resolve/12ad1a68e4256d0fab1701396e18873393cdc248/train.csv",
+      "bytes": 19041186,
+      "sha256": "1d61a85be60d0f607f7d9bd8d59e447c3e91d3bac02fb91b715f5d9ff726e6d3",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "valid.csv": {
+      "url": "https://huggingface.co/datasets/chengxuphd/liar2/resolve/12ad1a68e4256d0fab1701396e18873393cdc248/valid.csv",
+      "bytes": 2376932,
+      "sha256": "b95d92b004f57e5771f60c9dca911d711c10de75f31085f72aac094ed9697a9b",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "test.csv": {
+      "url": "https://huggingface.co/datasets/chengxuphd/liar2/resolve/12ad1a68e4256d0fab1701396e18873393cdc248/test.csv",
+      "bytes": 2384586,
+      "sha256": "93f31acb6795221f36d8e8050e9926b119b88464cad6f287e2269e77b33b1322",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    }
+  },
+  "xfact": {
+    "train.all.tsv": {
+      "url": "https://raw.githubusercontent.com/utahnlp/x-fact/c58b1ea78753977528485469428ff356a4b837e4/data/x-fact/train.all.tsv",
+      "bytes": 38723706,
+      "sha256": "55f7385af77baab3fdd92cc2e3b7368fb9b8300a34831d86091ad22b88499661",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "dev.all.tsv": {
+      "url": "https://raw.githubusercontent.com/utahnlp/x-fact/c58b1ea78753977528485469428ff356a4b837e4/data/x-fact/dev.all.tsv",
+      "bytes": 5245528,
+      "sha256": "faed99c2ee9e7ea505a1bae88c06bd2c686804b5e1e786551e589b5f89df8199",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "test.all.tsv": {
+      "url": "https://raw.githubusercontent.com/utahnlp/x-fact/c58b1ea78753977528485469428ff356a4b837e4/data/x-fact/test.all.tsv",
+      "bytes": 7874799,
+      "sha256": "b126a4f7e16ec72f554a79e1fffaef8d71ba03ec9e07072ff7484a502cf37cbb",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    },
+    "ood.tsv": {
+      "url": "https://raw.githubusercontent.com/utahnlp/x-fact/c58b1ea78753977528485469428ff356a4b837e4/data/x-fact/ood.tsv",
+      "bytes": 4658141,
+      "sha256": "6524dceae75cc37e26304c281a0df09e359718b66d0f628d9c11bca2582b0d1e",
+      "downloaded_utc": "2026-12-17 22:43",
+      "server_last_modified": null,
+      "pinned_version": true
+    }
+  },
+  "isot": {
+    "isot.zip": {
+      "url": "https://onlineacademiccommunity.uvic.ca/isot/wp-content/uploads/sites/7295/2023/03/News-_dataset.zip",
+      "bytes": 43106824,
+      "sha256": "1846d4ca7abfedb53a4f7c233489d23a0e6c8bb79e7f56fb8345c4faceae5268",
+      "downloaded_utc": "2026-12-17 22:44",
+      "server_last_modified": "Thu, 09 Mar 2023 00:15:12 GMT",
+      "pinned_version": false
+    }
+  },
+  "llamalens_hi": {
+    "fake_news_test.json": {
+      "url": "https://huggingface.co/datasets/QCRI/LlamaLens-Hindi/resolve/f5a1ded673989957ad50f2fbd487ec15b7a2736b/fake-news/test.json",
+      "bytes": 28063664,
+      "sha256": "3279f6cd42b990f3bcc80854dccadfaf28b37e19666d2cb0a5b2d82bee7df507",
+      "downloaded_utc": "2026-12-17 22:44",
+      "server_last_modified": null,
+      "pinned_version": true
+    }
+  },
+  "zenodo_hi": {
+    "hindi_news.zip": {
+      "url": "https://zenodo.org/api/records/11408513/files/Hindi_F%26R_News.zip/content",
+      "bytes": 59650455,
+      "sha256": "5a613af50db4164687b8808ed75a783af88d7c449982ebe8a178affc21d3337e",
+      "downloaded_utc": "2026-12-17 22:46",
+      "server_last_modified": null,
+      "pinned_version": false
+    }
+  },
+  "bfnk": {
+    "bharatfakenewskosh.zip": {
+      "url": "https://www.kaggle.com/api/v1/datasets/download/man2191989/bharatfakenewskosh",
+      "bytes": 10735967,
+      "sha256": "330feb9b24b48f49c4113ca6de87695f1bd0821d29361a86e2b27ab35a77c69c",
+      "downloaded_utc": "2026-12-17 22:46",
+      "server_last_modified": "Thu, 31 Aug 2023 01:53:03 GMT",
+      "pinned_version": false
+    }
+  }
+}
