@@ -5,8 +5,8 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 > This system estimates whether text resembles known misinformation.
 > It does **not** establish whether a claim is true.
 
-**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) complete.
-No model has been trained yet.
+**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) and Stage 3 (classical baselines) complete.
+Transformers (Stage 4) are next.
 
 ## Setup (Windows, Python 3.12)
 
@@ -54,3 +54,11 @@ Results and remaining weaknesses: [docs/dataset_build_findings.md](docs/dataset_
 | `docs/` | Written findings for the report |
 | `data/raw/`, `models/` | Created by scripts, not committed (licences, size) |
 | `data/manifest.json` | Fingerprints of every downloaded file (committed) |
+
+## Classical baselines (Stage 3)
+
+```powershell
+.\.venv\Scripts\python.exe -I -m fnd.train_classical
+```
+
+Results and what they mean: [docs/classical_findings.md](docs/classical_findings.md).
