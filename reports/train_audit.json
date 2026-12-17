@@ -1,0 +1,337 @@
+{
+  "seed": 42,
+  "datasets": {
+    "train/all": {
+      "role": "cleaned",
+      "source": "train",
+      "rows": 26711,
+      "empty_text": 0,
+      "labels": {
+        "real": 15043,
+        "fake": 11668
+      },
+      "languages": {
+        "en": 15817,
+        "hi": 10894
+      },
+      "exact_duplicate_rows": 0,
+      "near_duplicate_rows": 0,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 15043,
+          "words_p10_p50_p90": [
+            10,
+            17,
+            39
+          ],
+          "devanagari_pct": 43.7,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.0,
+          "debunk_word_pct": 1.7,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 13.7,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 11668,
+          "words_p10_p50_p90": [
+            8,
+            15,
+            36
+          ],
+          "devanagari_pct": 37.1,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.1,
+          "debunk_word_pct": 6.5,
+          "debunk_prefix_pct": 0.1,
+          "all_caps_word_pct": 13.0,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.671,
+      "top_words": {
+        "fake": [
+          "the",
+          "है",
+          "coronavirus",
+          "video",
+          "वीडियो",
+          "photo",
+          "a",
+          "मुस्लिम"
+        ],
+        "real": [
+          "बोले",
+          "covid19",
+          "जानिए",
+          "देखें",
+          "via",
+          "cases",
+          "जानें",
+          "says"
+        ]
+      },
+      "origin_purity": {
+        "purity": 0.978,
+        "coverage_pct": 97.8,
+        "n_origins": 41
+      },
+      "top_origins": {
+        "fake": {
+          "factcrescendo.com": 1422,
+          "factly.in": 1143,
+          "thequint.com": 924,
+          "amarujala.com": 571,
+          "en.youturn.in": 483
+        },
+        "real": {
+          "hindi.asianetnews.com": 2303,
+          "TRIBUNEINDIA": 1475,
+          "THESTATESMAN": 927,
+          "hindi.oneindia.com": 814,
+          "THEPRINT": 689
+        }
+      }
+    },
+    "train/hi": {
+      "role": "cleaned",
+      "source": "train",
+      "rows": 10894,
+      "empty_text": 0,
+      "labels": {
+        "real": 6568,
+        "fake": 4326
+      },
+      "languages": {
+        "hi": 10894
+      },
+      "exact_duplicate_rows": 0,
+      "near_duplicate_rows": 0,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 6568,
+          "words_p10_p50_p90": [
+            13,
+            18,
+            36
+          ],
+          "devanagari_pct": 100.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.0,
+          "debunk_word_pct": 3.1,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 5.9,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 4326,
+          "words_p10_p50_p90": [
+            9,
+            16,
+            38
+          ],
+          "devanagari_pct": 100.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.1,
+          "debunk_word_pct": 7.9,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 1.5,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.763,
+      "top_words": {
+        "fake": [
+          "है",
+          "वीडियो",
+          "मुस्लिम",
+          "तस्वीर",
+          "फोटो",
+          "वोट",
+          "कोरोनावायरस",
+          "यह"
+        ],
+        "real": [
+          "बोले",
+          "जानिए",
+          "जानें",
+          "via",
+          "देखें",
+          "कहा",
+          "pm",
+          "कोरोना"
+        ]
+      },
+      "origin_purity": {
+        "purity": 1.0,
+        "coverage_pct": 99.5,
+        "n_origins": 11
+      },
+      "top_origins": {
+        "fake": {
+          "factcrescendo.com": 1269,
+          "thequint.com": 747,
+          "amarujala.com": 571,
+          "hindi.thequint.com": 240,
+          "vishvasnews.com": 158
+        },
+        "real": {
+          "hindi.asianetnews.com": 2303,
+          "hindi.oneindia.com": 814,
+          "aajtak.in": 440,
+          "bhaskar.com": 34,
+          "factcrescendo.com": 3
+        }
+      }
+    },
+    "train/en": {
+      "role": "cleaned",
+      "source": "train",
+      "rows": 15817,
+      "empty_text": 0,
+      "labels": {
+        "real": 8475,
+        "fake": 7342
+      },
+      "languages": {
+        "en": 15817
+      },
+      "exact_duplicate_rows": 0,
+      "near_duplicate_rows": 0,
+      "replacement_char_rows": 0,
+      "same_text_both_labels": 0,
+      "by_group": {
+        "real": {
+          "n": 8475,
+          "words_p10_p50_p90": [
+            8,
+            15,
+            40
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.1,
+          "debunk_word_pct": 0.6,
+          "debunk_prefix_pct": 0.0,
+          "all_caps_word_pct": 19.8,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        },
+        "fake": {
+          "n": 7342,
+          "words_p10_p50_p90": [
+            8,
+            15,
+            35
+          ],
+          "devanagari_pct": 0.0,
+          "url_pct": 0.0,
+          "handle_or_hashtag_pct": 0.0,
+          "debunk_word_pct": 5.7,
+          "debunk_prefix_pct": 0.2,
+          "all_caps_word_pct": 19.7,
+          "broken_char_pct": 0.0,
+          "empty_pct": 0.0
+        }
+      },
+      "style_only_auc": 0.63,
+      "top_words": {
+        "fake": [
+          "video",
+          "coronavirus",
+          "the",
+          "photo",
+          "a",
+          "news",
+          "19",
+          "corona"
+        ],
+        "real": [
+          "covid19",
+          "says",
+          "cases",
+          "today",
+          "data",
+          "states",
+          "govt",
+          "tests"
+        ]
+      },
+      "origin_purity": {
+        "purity": 0.961,
+        "coverage_pct": 96.2,
+        "n_origins": 34
+      },
+      "top_origins": {
+        "fake": {
+          "factly.in": 1143,
+          "en.youturn.in": 480,
+          "verafiles.org": 340,
+          "logicallyfacts.com": 307,
+          "factcheck.org": 249
+        },
+        "real": {
+          "TRIBUNEINDIA": 1475,
+          "THESTATESMAN": 927,
+          "THEPRINT": 689,
+          "INDIANEXPRESS": 490,
+          "THESTATEMAN": 326
+        }
+      }
+    }
+  },
+  "overlap_between_datasets": [],
+  "source_composition": {
+    "all": {
+      "fake_share_by_source": {
+        "bsakash_real": 0.0,
+        "claimreview": 0.945,
+        "constraint_en": 0.449,
+        "constraint_hi": 0.273,
+        "ifnd": 0.0
+      },
+      "rows_by_source": {
+        "bsakash_real": 3591,
+        "claimreview": 7840,
+        "constraint_en": 6991,
+        "constraint_hi": 4089,
+        "ifnd": 4200
+      },
+      "source_purity": 0.824
+    },
+    "hi": {
+      "fake_share_by_source": {
+        "bsakash_real": 0.0,
+        "claimreview": 0.999,
+        "constraint_hi": 0.273
+      },
+      "rows_by_source": {
+        "bsakash_real": 3591,
+        "claimreview": 3214,
+        "constraint_hi": 4089
+      },
+      "source_purity": 0.897
+    },
+    "en": {
+      "fake_share_by_source": {
+        "claimreview": 0.908,
+        "constraint_en": 0.449,
+        "ifnd": 0.0
+      },
+      "rows_by_source": {
+        "claimreview": 4626,
+        "constraint_en": 6991,
+        "ifnd": 4200
+      },
+      "source_purity": 0.774
+    }
+  }
+}

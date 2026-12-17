@@ -1,0 +1,117 @@
+{
+  "funnel": {
+    "constraint_hi": {
+      "1 selected": 5996,
+      "3 after clean + length/language filter": 5902,
+      "4 after removing test-set texts": 5901,
+      "5 after removing duplicates and conflicts": 5841,
+      "6 after cap": 5841
+    },
+    "constraint_en": {
+      "1 selected": 10700,
+      "3 after clean + length/language filter": 10676,
+      "4 after removing test-set texts": 10185,
+      "5 after removing duplicates and conflicts": 9986,
+      "6 after cap": 9986
+    },
+    "claimreview": {
+      "1 selected": 32621,
+      "3 after clean + length/language filter": 31436,
+      "4 after removing test-set texts": 31325,
+      "5 after removing duplicates and conflicts": 30717,
+      "6 after cap": 11200
+    },
+    "bsakash_real": {
+      "1 selected": 6158,
+      "3 after clean + length/language filter": 6115,
+      "4 after removing test-set texts": 6115,
+      "5 after removing duplicates and conflicts": 5130,
+      "6 after cap": 5130
+    },
+    "ifnd": {
+      "1 selected": 37800,
+      "3 after clean + length/language filter": 37649,
+      "4 after removing test-set texts": 37649,
+      "5 after removing duplicates and conflicts": 33111,
+      "6 after cap": 6000
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 26711,
+      "by_group": {
+        "en/claimreview/real": 426,
+        "en/claimreview/fake": 4200,
+        "en/constraint_en/real": 3849,
+        "en/constraint_en/fake": 3142,
+        "en/ifnd/real": 4200,
+        "hi/bsakash_real/real": 3591,
+        "hi/claimreview/real": 4,
+        "hi/claimreview/fake": 3210,
+        "hi/constraint_hi/real": 2973,
+        "hi/constraint_hi/fake": 1116
+      }
+    },
+    "val": {
+      "rows": 5724,
+      "by_group": {
+        "en/claimreview/real": 91,
+        "en/claimreview/fake": 900,
+        "en/constraint_en/real": 825,
+        "en/constraint_en/fake": 673,
+        "en/ifnd/real": 900,
+        "hi/bsakash_real/real": 770,
+        "hi/claimreview/real": 1,
+        "hi/claimreview/fake": 688,
+        "hi/constraint_hi/real": 637,
+        "hi/constraint_hi/fake": 239
+      }
+    },
+    "test": {
+      "rows": 5722,
+      "by_group": {
+        "en/claimreview/real": 92,
+        "en/claimreview/fake": 900,
+        "en/constraint_en/real": 824,
+        "en/constraint_en/fake": 673,
+        "en/ifnd/real": 900,
+        "hi/bsakash_real/real": 769,
+        "hi/claimreview/real": 1,
+        "hi/claimreview/fake": 687,
+        "hi/constraint_hi/real": 637,
+        "hi/constraint_hi/fake": 239
+      }
+    }
+  },
+  "evals": {
+    "liar2": {
+      "rows": 15616,
+      "by_group": {
+        "en/liar2/real": 5999,
+        "en/liar2/fake": 9617
+      }
+    },
+    "xfact_hi": {
+      "rows": 1156,
+      "by_group": {
+        "hi/xfact_hi/fake": 1156
+      }
+    },
+    "isot": {
+      "rows": 38314,
+      "by_group": {
+        "en/isot/real": 20922,
+        "en/isot/fake": 17392
+      }
+    }
+  },
+  "seed": 42,
+  "sha256": {
+    "train.csv": "3cd7d1f18f4d84017ad77aa46bb78918f6b9dc5935605e31d548e0d3624b57aa",
+    "val.csv": "59e2875bb7afd4bcf1cfe9dd744e4ba18c0d8276a076135768051548a5cf29b4",
+    "test.csv": "373f960a0dd2593e09bb755dcf1d06a3ccc0d7b833ff80add71d29d05d902897",
+    "eval_liar2.csv": "4f03c7517631c45a131d533da44cab5340be022181c57a138c6f6be408d65987",
+    "eval_xfact_hi.csv": "11f9ce329dc786731cfcc036f3c3a36f1a7c34a28f8433109a51be9b00140055",
+    "eval_isot.csv": "45a6f712ddadd0cc7bcd6a250e252b5673857c9a06da5e559189a92785d99f6e"
+  }
+}

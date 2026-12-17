@@ -229,6 +229,35 @@ def run_audit(names: list[str] | None = None) -> dict[str, Any]:
     return results
 
 
+def audit_cleaned(split: str = "train") -> dict[str, Any]:
+    """Run the same shortcut tests on the cleaned training data (all / Hindi / English).
+
+    Also records how well the *source* of a text alone predicts its label, because in the
+    cleaned data fake and real come mostly from different datasets.
+    """
+    from fnd.build_dataset import load_processed  # imported here: build_dataset does not need audit
+
+    seed = load_config()["seed"]
+    data = load_processed(split)
+    data["label"] = pd.array(data["label"], dtype="Int8")
+    data["origin"] = data["origin"].replace("", None)
+    data["raw_label"] = None
+    data["orig_split"] = None
+    results: dict[str, Any] = {"seed": seed, "datasets": {}, "overlap_between_datasets": [], "source_composition": {}}
+    for scope, part in (("all", data), ("hi", data[data["language"] == "hi"]), ("en", data[data["language"] == "en"])):
+        print(f"auditing cleaned {split}/{scope} ...", flush=True)
+        results["datasets"][f"{split}/{scope}"] = {"role": "cleaned", "source": split, **profile(part, seed)}
+        table = part.groupby(["source", "label"]).size().unstack(fill_value=0)
+        sources = part.assign(origin=part["source"])
+        purity = origin_purity(sources, min_rows=1)
+        results["source_composition"][scope] = {
+            "fake_share_by_source": {s: round(float(r.get(1, 0) / (r.get(0, 0) + r.get(1, 0))), 3) for s, r in table.iterrows()},
+            "rows_by_source": {s: int(r.sum()) for s, r in table.iterrows()},
+            "source_purity": purity["purity"] if purity else None,
+        }
+    return results
+
+
 def _fmt(value: Any) -> str:
     return "-" if value is None else str(value)
 
@@ -266,6 +295,13 @@ def to_markdown(audit: dict[str, Any]) -> str:
     for n, p in d.items():
         for label, counts in p["top_origins"].items():
             lines.append(f"| {n} | {label} | {', '.join(f'{k} ({v})' for k, v in counts.items())} |")
+    if audit.get("source_composition"):
+        lines += ["", "## 5b. How much does the source alone give away?", "",
+                  "source purity = accuracy of guessing the label from the dataset a text came from (0.5 would be no clue).", "",
+                  "| scope | source purity | fake share by source (rows) |", "|---|---|---|"]
+        for scope, c in audit["source_composition"].items():
+            parts = ", ".join(f"{s}: {c['fake_share_by_source'][s]:.0%} ({c['rows_by_source'][s]})" for s in c["rows_by_source"])
+            lines.append(f"| {scope} | {_fmt(c['source_purity'])} | {parts} |")
     lines += ["", "## 6. Same text in two datasets (train/test leak risk)", ""]
     if audit["overlap_between_datasets"]:
         lines += ["| dataset A | dataset B | shared texts | where they come from |", "|---|---|---|---|"]
@@ -282,12 +318,19 @@ def main(argv: list[str] | None = None) -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("datasets", nargs="*", help=f"any of: {', '.join(VIEWS)} (default: all)")
+    parser.add_argument("--cleaned", action="store_true", help="audit the cleaned training split instead (needs fnd.build_dataset first)")
     args = parser.parse_args(argv)
+    out = project_path("reports")
+    if args.cleaned:
+        audit = audit_cleaned()
+        (out / "train_audit.json").write_text(json.dumps(audit, indent=2, ensure_ascii=False), encoding="utf-8")
+        (out / "train_audit.md").write_text(to_markdown(audit).replace("# Data audit", "# Audit of the cleaned training split", 1), encoding="utf-8")
+        print("Saved reports/train_audit.md and train_audit.json")
+        return
     unknown = [n for n in args.datasets if n not in VIEWS]
     if unknown:
         sys.exit(f"Unknown dataset(s): {unknown}")
     audit = run_audit(args.datasets or None)
-    out = project_path("reports")
     (out / "data_audit.json").write_text(json.dumps(audit, indent=2, ensure_ascii=False), encoding="utf-8")
     (out / "data_audit.md").write_text(to_markdown(audit), encoding="utf-8")
     print(f"Saved {(out / 'data_audit.md').relative_to(PROJECT_ROOT)} and data_audit.json")

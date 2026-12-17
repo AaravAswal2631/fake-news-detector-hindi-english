@@ -5,7 +5,8 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 > This system estimates whether text resembles known misinformation.
 > It does **not** establish whether a claim is true.
 
-**Status:** Stage 0 (setup) and Stage 1 (data audit) complete. No model has been trained yet.
+**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) complete.
+No model has been trained yet.
 
 ## Setup (Windows, Python 3.12)
 
@@ -32,6 +33,15 @@ The first run downloads the two pretrained models from Hugging Face.
 ```
 
 Results and what they mean: [docs/data_audit_findings.md](docs/data_audit_findings.md).
+
+## Build the cleaned train / validation / test sets (Stage 2)
+
+```powershell
+.\.venv\Scripts\python.exe -I -m fnd.build_dataset   # writes data/processed/*.csv (about 1 minute)
+.\.venv\Scripts\python.exe -I -m fnd.audit --cleaned # checks the cleaned data for shortcuts
+```
+
+Results and remaining weaknesses: [docs/dataset_build_findings.md](docs/dataset_build_findings.md).
 
 ## Folders
 
