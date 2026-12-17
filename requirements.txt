@@ -1,0 +1,32 @@
+# Direct dependencies, pinned. Python 3.12.
+# Full list including indirect packages: requirements-lock.txt
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+# Deep learning (cu130 = build for NVIDIA GPUs, CUDA 13.0)
+torch==2.14.1+cu130
+transformers==5.27.1
+accelerate==1.16.0
+sentencepiece==0.2.3
+
+# Classical ML and data
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+openpyxl==3.1.5
+joblib==1.6.0
+PyYAML==6.0.5
+indic-nlp-library==0.92
+
+# Explainability and plots
+lime==0.2.0.1
+matplotlib==3.11.2
+
+# Website and article extraction
+fastapi==0.168.3
+uvicorn==0.58.0
+jinja2==3.1.6
+trafilatura==2.4.0
+
+# Testing
+pytest==9.2.0
+httpx==0.29.0

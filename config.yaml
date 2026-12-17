@@ -1,0 +1,25 @@
+# One place for every setting, so experiments are easy to repeat.
+
+seed: 42
+
+paths:            # relative to the project root
+  raw: data/raw
+  processed: data/processed
+  models: models
+  reports: reports
+
+labels:           # used everywhere: 0 = real, 1 = fake
+  real: 0
+  fake: 1
+
+transformers:     # "revision" locks the exact version of the weights
+  muril:
+    name: google/muril-base-cased
+    revision: afd9f36c7923d54e97903922ff1b260d091d202f
+  xlmr:
+    name: FacebookAI/xlm-roberta-base
+    revision: e73636d4f797dec63c3081bb6ed5c7b0bb3f2089
+
+training:
+  max_length: 128   # tokens per text; our data is short claims and headlines
+  batch_size: 16

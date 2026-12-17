@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large or licence-restricted files: rebuilt by scripts, never committed
+data/raw/
+data/processed/
+models/
+
+# Secrets and editor files
+.env
+.vscode/
+.idea/

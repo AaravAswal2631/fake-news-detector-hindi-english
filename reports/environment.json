@@ -1,0 +1,45 @@
+{
+  "python": "3.12.10",
+  "packages": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.27.1",
+    "accelerate": "1.16.0",
+    "sentencepiece": "0.2.3",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "openpyxl": "3.1.5",
+    "joblib": "1.6.0",
+    "PyYAML": "6.0.5",
+    "indic-nlp-library": "0.92",
+    "lime": "0.2.0.1",
+    "matplotlib": "3.11.2",
+    "fastapi": "0.168.3",
+    "uvicorn": "0.58.0",
+    "jinja2": "3.1.6",
+    "trafilatura": "2.4.0",
+    "pytest": "9.2.0",
+    "httpx": "0.29.0"
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "memory_gb": 8.0,
+    "cuda": "13.0"
+  },
+  "models": {
+    "muril": {
+      "model": "google/muril-base-cased",
+      "parameters_millions": 237.6,
+      "tokens_in_hindi_sample": 14,
+      "training_texts_per_second": 124.5,
+      "peak_gpu_memory_gb": 4.49
+    },
+    "xlmr": {
+      "model": "FacebookAI/xlm-roberta-base",
+      "parameters_millions": 278.0,
+      "tokens_in_hindi_sample": 20,
+      "training_texts_per_second": 110.7,
+      "peak_gpu_memory_gb": 5.25
+    }
+  }
+}
