@@ -1,0 +1,396 @@
+{
+  "rule_reuters": {
+    "n": 5748,
+    "fake_share": 0.4539,
+    "accuracy": 0.9932,
+    "precision_fake": 0.9988,
+    "recall_fake": 0.9862,
+    "f1_fake": 0.9925,
+    "macro_f1": 0.9931,
+    "roc_auc": 0.9926,
+    "confusion": [
+      [
+        3136,
+        3
+      ],
+      [
+        36,
+        2573
+      ]
+    ]
+  },
+  "reuters_share": {
+    "real": 0.9982,
+    "fake": 0.0125
+  },
+  "variants": {
+    "full articles": {
+      "inside_isot": {
+        "n": 5748,
+        "fake_share": 0.4539,
+        "accuracy": 0.9906,
+        "precision_fake": 0.9934,
+        "recall_fake": 0.9858,
+        "f1_fake": 0.9896,
+        "macro_f1": 0.9905,
+        "roc_auc": 0.9995,
+        "confusion": [
+          [
+            3122,
+            17
+          ],
+          [
+            37,
+            2572
+          ]
+        ]
+      },
+      "our_test_split": {
+        "n": 5722,
+        "fake_share": 0.4367,
+        "accuracy": 0.4381,
+        "precision_fake": 0.4361,
+        "recall_fake": 0.9772,
+        "f1_fake": 0.603,
+        "macro_f1": 0.321,
+        "roc_auc": 0.5508,
+        "confusion": [
+          [
+            65,
+            3158
+          ],
+          [
+            57,
+            2442
+          ]
+        ]
+      },
+      "liar2": {
+        "n": 15616,
+        "fake_share": 0.6158,
+        "accuracy": 0.6176,
+        "precision_fake": 0.6216,
+        "recall_fake": 0.9687,
+        "f1_fake": 0.7573,
+        "macro_f1": 0.4281,
+        "roc_auc": 0.6074,
+        "confusion": [
+          [
+            328,
+            5671
+          ],
+          [
+            301,
+            9316
+          ]
+        ]
+      },
+      "top_words": {
+        "fake": [
+          "via",
+          "read more",
+          "image",
+          "read",
+          "featured image",
+          "featured",
+          "t",
+          "this",
+          "just",
+          "image via",
+          "us",
+          "gop"
+        ],
+        "real": [
+          "reuters",
+          "said",
+          "washington reuters",
+          "said on",
+          "u",
+          "u s",
+          "reuters the",
+          "on tuesday",
+          "on wednesday",
+          "on",
+          "washington",
+          "on thursday"
+        ]
+      }
+    },
+    "first 60 words": {
+      "inside_isot": {
+        "n": 5748,
+        "fake_share": 0.4539,
+        "accuracy": 0.9934,
+        "precision_fake": 0.9954,
+        "recall_fake": 0.99,
+        "f1_fake": 0.9927,
+        "macro_f1": 0.9933,
+        "roc_auc": 0.9995,
+        "confusion": [
+          [
+            3127,
+            12
+          ],
+          [
+            26,
+            2583
+          ]
+        ]
+      },
+      "our_test_split": {
+        "n": 5722,
+        "fake_share": 0.4367,
+        "accuracy": 0.4514,
+        "precision_fake": 0.4413,
+        "recall_fake": 0.9628,
+        "f1_fake": 0.6052,
+        "macro_f1": 0.3533,
+        "roc_auc": 0.5583,
+        "confusion": [
+          [
+            177,
+            3046
+          ],
+          [
+            93,
+            2406
+          ]
+        ]
+      },
+      "liar2": {
+        "n": 15616,
+        "fake_share": 0.6158,
+        "accuracy": 0.6116,
+        "precision_fake": 0.6182,
+        "recall_fake": 0.9661,
+        "f1_fake": 0.7539,
+        "macro_f1": 0.4164,
+        "roc_auc": 0.5618,
+        "confusion": [
+          [
+            260,
+            5739
+          ],
+          [
+            326,
+            9291
+          ]
+        ]
+      },
+      "top_words": {
+        "fake": [
+          "just",
+          "trump",
+          "this",
+          "t",
+          "obama",
+          "is",
+          "you",
+          "it s",
+          "us",
+          "president trump",
+          "gop",
+          "america"
+        ],
+        "real": [
+          "reuters",
+          "washington reuters",
+          "said",
+          "washington",
+          "reuters the",
+          "said on",
+          "on",
+          "u",
+          "u s",
+          "reuters a",
+          "president donald",
+          "on wednesday"
+        ]
+      }
+    },
+    "first 60 words, Reuters removed": {
+      "inside_isot": {
+        "n": 5748,
+        "fake_share": 0.4539,
+        "accuracy": 0.9748,
+        "precision_fake": 0.9764,
+        "recall_fake": 0.9678,
+        "f1_fake": 0.9721,
+        "macro_f1": 0.9745,
+        "roc_auc": 0.9964,
+        "confusion": [
+          [
+            3078,
+            61
+          ],
+          [
+            84,
+            2525
+          ]
+        ]
+      },
+      "our_test_split": {
+        "n": 5722,
+        "fake_share": 0.4367,
+        "accuracy": 0.4818,
+        "precision_fake": 0.4524,
+        "recall_fake": 0.8872,
+        "f1_fake": 0.5993,
+        "macro_f1": 0.4331,
+        "roc_auc": 0.5501,
+        "confusion": [
+          [
+            540,
+            2683
+          ],
+          [
+            282,
+            2217
+          ]
+        ]
+      },
+      "liar2": {
+        "n": 15616,
+        "fake_share": 0.6158,
+        "accuracy": 0.6044,
+        "precision_fake": 0.6259,
+        "recall_fake": 0.8894,
+        "f1_fake": 0.7347,
+        "macro_f1": 0.4788,
+        "roc_auc": 0.5651,
+        "confusion": [
+          [
+            886,
+            5113
+          ],
+          [
+            1064,
+            8553
+          ]
+        ]
+      },
+      "top_words": {
+        "fake": [
+          "just",
+          "trump",
+          "obama",
+          "gop",
+          "t",
+          "us",
+          "president trump",
+          "this",
+          "is",
+          "it s",
+          "america",
+          "you"
+        ],
+        "real": [
+          "said",
+          "said on",
+          "u",
+          "u s",
+          "on",
+          "president donald",
+          "on wednesday",
+          "on tuesday",
+          "on thursday",
+          "on monday",
+          "on friday",
+          "tuesday"
+        ]
+      }
+    },
+    "full articles, Reuters removed": {
+      "inside_isot": {
+        "n": 5748,
+        "fake_share": 0.4539,
+        "accuracy": 0.9875,
+        "precision_fake": 0.9922,
+        "recall_fake": 0.9801,
+        "f1_fake": 0.9861,
+        "macro_f1": 0.9874,
+        "roc_auc": 0.9991,
+        "confusion": [
+          [
+            3119,
+            20
+          ],
+          [
+            52,
+            2557
+          ]
+        ]
+      },
+      "our_test_split": {
+        "n": 5722,
+        "fake_share": 0.4367,
+        "accuracy": 0.4408,
+        "precision_fake": 0.4361,
+        "recall_fake": 0.9564,
+        "f1_fake": 0.599,
+        "macro_f1": 0.3376,
+        "roc_auc": 0.5419,
+        "confusion": [
+          [
+            132,
+            3091
+          ],
+          [
+            109,
+            2390
+          ]
+        ]
+      },
+      "liar2": {
+        "n": 15616,
+        "fake_share": 0.6158,
+        "accuracy": 0.6169,
+        "precision_fake": 0.6263,
+        "recall_fake": 0.9367,
+        "f1_fake": 0.7507,
+        "macro_f1": 0.4618,
+        "roc_auc": 0.604,
+        "confusion": [
+          [
+            625,
+            5374
+          ],
+          [
+            609,
+            9008
+          ]
+        ]
+      },
+      "top_words": {
+        "fake": [
+          "via",
+          "read more",
+          "read",
+          "image",
+          "featured image",
+          "featured",
+          "this",
+          "t",
+          "image via",
+          "just",
+          "us",
+          "president trump"
+        ],
+        "real": [
+          "said",
+          "said on",
+          "u",
+          "u s",
+          "on",
+          "on tuesday",
+          "on wednesday",
+          "on thursday",
+          "president donald",
+          "on friday",
+          "said in",
+          "s president"
+        ]
+      }
+    }
+  }
+}

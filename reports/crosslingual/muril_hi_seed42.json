@@ -1,0 +1,71 @@
+{
+  "model": "muril",
+  "trained_on": "hi",
+  "seed": 42,
+  "train_rows": 10894,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3924,
+      "val_macro_f1": 0.9276,
+      "seconds": 101.9,
+      "kept": false
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1866,
+      "val_macro_f1": 0.9331,
+      "seconds": 102.1,
+      "kept": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1156,
+      "val_macro_f1": 0.9426,
+      "seconds": 103.3,
+      "kept": true
+    }
+  ],
+  "tests": {
+    "hi": {
+      "n": 2333,
+      "fake_share": 0.3969,
+      "accuracy": 0.9443,
+      "precision_fake": 0.9374,
+      "recall_fake": 0.9212,
+      "f1_fake": 0.9292,
+      "macro_f1": 0.9416,
+      "roc_auc": 0.9847,
+      "confusion": [
+        [
+          1350,
+          57
+        ],
+        [
+          73,
+          853
+        ]
+      ]
+    },
+    "en": {
+      "n": 3389,
+      "fake_share": 0.4641,
+      "accuracy": 0.771,
+      "precision_fake": 0.8063,
+      "recall_fake": 0.6669,
+      "f1_fake": 0.73,
+      "macro_f1": 0.7656,
+      "roc_auc": 0.8498,
+      "confusion": [
+        [
+          1564,
+          252
+        ],
+        [
+          524,
+          1049
+        ]
+      ]
+    }
+  }
+}

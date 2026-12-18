@@ -1,0 +1,71 @@
+{
+  "model": "xlmr",
+  "trained_on": "en",
+  "seed": 42,
+  "train_rows": 15817,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3536,
+      "val_macro_f1": 0.9213,
+      "seconds": 159.6,
+      "kept": false
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.192,
+      "val_macro_f1": 0.933,
+      "seconds": 160.6,
+      "kept": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.125,
+      "val_macro_f1": 0.9387,
+      "seconds": 162.4,
+      "kept": true
+    }
+  ],
+  "tests": {
+    "hi": {
+      "n": 2333,
+      "fake_share": 0.3969,
+      "accuracy": 0.7647,
+      "precision_fake": 0.6465,
+      "recall_fake": 0.8985,
+      "f1_fake": 0.7519,
+      "macro_f1": 0.7641,
+      "roc_auc": 0.8813,
+      "confusion": [
+        [
+          952,
+          455
+        ],
+        [
+          94,
+          832
+        ]
+      ]
+    },
+    "en": {
+      "n": 3389,
+      "fake_share": 0.4641,
+      "accuracy": 0.9481,
+      "precision_fake": 0.933,
+      "recall_fake": 0.9568,
+      "f1_fake": 0.9448,
+      "macro_f1": 0.9479,
+      "roc_auc": 0.9857,
+      "confusion": [
+        [
+          1708,
+          108
+        ],
+        [
+          68,
+          1505
+        ]
+      ]
+    }
+  }
+}

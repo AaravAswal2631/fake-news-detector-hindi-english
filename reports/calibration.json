@@ -1,0 +1,926 @@
+{
+  "runs": [
+    "muril_seed42",
+    "muril_seed43",
+    "muril_seed44",
+    "xlmr_seed42",
+    "xlmr_seed43",
+    "xlmr_seed44"
+  ],
+  "target_accuracy": 0.95,
+  "systems": {
+    "single (muril_seed42)": {
+      "temperature": 1.604,
+      "tau_raw": 0.675,
+      "tau_after_temperature": 0.61,
+      "sets": {
+        "test": {
+          "raw": {
+            "n": 5722,
+            "accuracy": 0.9462,
+            "mean_confidence": 0.9878,
+            "ece": 0.0435,
+            "wrong_and_90pc_sure": 0.0456,
+            "error_detection_auc": 0.8685592667399096,
+            "answered_share": 0.9925,
+            "accuracy_when_answered": 0.9493,
+            "macro_f1_when_answered": 0.9485
+          },
+          "after_temperature": {
+            "n": 5722,
+            "accuracy": 0.9462,
+            "mean_confidence": 0.9543,
+            "ece": 0.0307,
+            "wrong_and_90pc_sure": 0.036,
+            "error_detection_auc": 0.8685592667399096,
+            "answered_share": 0.9925,
+            "accuracy_when_answered": 0.9493,
+            "macro_f1_when_answered": 0.9485
+          },
+          "reliability": [
+            [
+              0.5225896068981716,
+              0.7857142857142857,
+              14
+            ],
+            [
+              0.5746518238024279,
+              0.36363636363636365,
+              11
+            ],
+            [
+              0.6253032365015575,
+              0.35714285714285715,
+              14
+            ],
+            [
+              0.6754673235118389,
+              0.875,
+              8
+            ],
+            [
+              0.729854984415902,
+              0.6666666666666666,
+              9
+            ],
+            [
+              0.7654613077640533,
+              0.4666666666666667,
+              15
+            ],
+            [
+              0.8251563819015727,
+              0.5882352941176471,
+              17
+            ],
+            [
+              0.877840255113209,
+              0.7352941176470589,
+              34
+            ],
+            [
+              0.9292818463806595,
+              0.4857142857142857,
+              70
+            ],
+            [
+              0.9941267553800683,
+              0.9593128390596745,
+              5530
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.9462
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.9918,
+              "accuracy_when_answered": 0.9493
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.9787,
+              "accuracy_when_answered": 0.9534
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.9664,
+              "accuracy_when_answered": 0.9593
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.8997,
+              "accuracy_when_answered": 0.9734
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.4677,
+              "accuracy_when_answered": 0.9903
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        },
+        "liar2": {
+          "raw": {
+            "n": 15616,
+            "accuracy": 0.6502,
+            "mean_confidence": 0.9541,
+            "ece": 0.304,
+            "wrong_and_90pc_sure": 0.2872,
+            "error_detection_auc": 0.6661836396272668,
+            "answered_share": 0.9648,
+            "accuracy_when_answered": 0.6561,
+            "macro_f1_when_answered": 0.563
+          },
+          "after_temperature": {
+            "n": 15616,
+            "accuracy": 0.6502,
+            "mean_confidence": 0.9012,
+            "ece": 0.251,
+            "wrong_and_90pc_sure": 0.2193,
+            "error_detection_auc": 0.666183810903861,
+            "answered_share": 0.9655,
+            "accuracy_when_answered": 0.6562,
+            "macro_f1_when_answered": 0.5632
+          },
+          "reliability": [
+            [
+              0.5259870433381626,
+              0.4642857142857143,
+              140
+            ],
+            [
+              0.5773160714341934,
+              0.4879518072289157,
+              166
+            ],
+            [
+              0.6237247156191476,
+              0.46835443037974683,
+              158
+            ],
+            [
+              0.6760672081689365,
+              0.5245901639344263,
+              183
+            ],
+            [
+              0.7244990670255252,
+              0.4846938775510204,
+              196
+            ],
+            [
+              0.7764885298348227,
+              0.5098814229249012,
+              253
+            ],
+            [
+              0.8246314929336565,
+              0.4415954415954416,
+              351
+            ],
+            [
+              0.8768432142953164,
+              0.5065502183406113,
+              458
+            ],
+            [
+              0.9290452583075159,
+              0.497029702970297,
+              1010
+            ],
+            [
+              0.9873464132512704,
+              0.6868750492087238,
+              12701
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.6502
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.9586,
+              "accuracy_when_answered": 0.6572
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.878,
+              "accuracy_when_answered": 0.6729
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.8133,
+              "accuracy_when_answered": 0.6869
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.4778,
+              "accuracy_when_answered": 0.7657
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.0126,
+              "accuracy_when_answered": 0.7157
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        },
+        "isot": {
+          "raw": {
+            "n": 38314,
+            "accuracy": 0.5119,
+            "mean_confidence": 0.9715,
+            "ece": 0.4596,
+            "wrong_and_90pc_sure": 0.4487,
+            "error_detection_auc": 0.7555051121911592,
+            "answered_share": 0.9803,
+            "accuracy_when_answered": 0.5128,
+            "macro_f1_when_answered": 0.4218
+          },
+          "after_temperature": {
+            "n": 38314,
+            "accuracy": 0.5119,
+            "mean_confidence": 0.926,
+            "ece": 0.4141,
+            "wrong_and_90pc_sure": 0.395,
+            "error_detection_auc": 0.7555052348792975,
+            "answered_share": 0.9807,
+            "accuracy_when_answered": 0.5127,
+            "macro_f1_when_answered": 0.4219
+          },
+          "reliability": [
+            [
+              0.525695797964115,
+              0.4925373134328358,
+              201
+            ],
+            [
+              0.573990801598299,
+              0.48663101604278075,
+              187
+            ],
+            [
+              0.6252264421951922,
+              0.42616033755274263,
+              237
+            ],
+            [
+              0.6747025065412817,
+              0.43410852713178294,
+              258
+            ],
+            [
+              0.7251533029171137,
+              0.42657342657342656,
+              286
+            ],
+            [
+              0.7757381914874141,
+              0.39325842696629215,
+              356
+            ],
+            [
+              0.8267750437337608,
+              0.43825665859564167,
+              413
+            ],
+            [
+              0.8769107886569101,
+              0.3279742765273312,
+              622
+            ],
+            [
+              0.9294214899158735,
+              0.3281365998515219,
+              1347
+            ],
+            [
+              0.9900532594543361,
+              0.5266370215363153,
+              34407
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.5119
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.977,
+              "accuracy_when_answered": 0.5132
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.9332,
+              "accuracy_when_answered": 0.5192
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.898,
+              "accuracy_when_answered": 0.5266
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.6703,
+              "accuracy_when_answered": 0.6222
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.001,
+              "accuracy_when_answered": 0.55
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        },
+        "xfact_hi": {
+          "raw": {
+            "n": 1156,
+            "accuracy": 0.9438,
+            "mean_confidence": 0.9866,
+            "ece": 0.0439,
+            "wrong_and_90pc_sure": 0.0441,
+            "error_detection_auc": 0.8006345625044066,
+            "answered_share": 0.9965,
+            "accuracy_when_answered": 0.9462
+          },
+          "after_temperature": {
+            "n": 1156,
+            "accuracy": 0.9438,
+            "mean_confidence": 0.9489,
+            "ece": 0.0362,
+            "wrong_and_90pc_sure": 0.0355,
+            "error_detection_auc": 0.8006345625044066,
+            "answered_share": 0.9965,
+            "accuracy_when_answered": 0.9462
+          },
+          "reliability": [
+            [
+              0.522384911775589,
+              0.0,
+              1
+            ],
+            [
+              0.610447034239769,
+              0.0,
+              2
+            ],
+            [
+              0.6727246642112732,
+              1.0,
+              2
+            ],
+            [
+              0.7275507152080536,
+              0.42857142857142855,
+              7
+            ],
+            [
+              0.7785218395292759,
+              0.5,
+              4
+            ],
+            [
+              0.8371765196323395,
+              0.6,
+              5
+            ],
+            [
+              0.8734338962369494,
+              0.6666666666666666,
+              9
+            ],
+            [
+              0.9312988494057208,
+              0.5,
+              16
+            ],
+            [
+              0.9929984479177709,
+              0.9612612612612612,
+              1110
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.9438
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.9957,
+              "accuracy_when_answered": 0.9461
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.974,
+              "accuracy_when_answered": 0.9547
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.9602,
+              "accuracy_when_answered": 0.9613
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.8789,
+              "accuracy_when_answered": 0.9754
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.0043,
+              "accuracy_when_answered": 0.0
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        }
+      }
+    },
+    "ensemble (mean of 6)": {
+      "temperature": 1.398,
+      "tau_raw": 0.5,
+      "tau_after_temperature": 0.5,
+      "sets": {
+        "test": {
+          "raw": {
+            "n": 5722,
+            "accuracy": 0.9526,
+            "mean_confidence": 0.9739,
+            "ece": 0.0259,
+            "wrong_and_90pc_sure": 0.0246,
+            "error_detection_auc": 0.8951781757773548,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.9526,
+            "error_detection_auc_agreement": 0.8785631939973776,
+            "macro_f1_when_answered": 0.9519
+          },
+          "after_temperature": {
+            "n": 5722,
+            "accuracy": 0.9526,
+            "mean_confidence": 0.9565,
+            "ece": 0.0105,
+            "wrong_and_90pc_sure": 0.0218,
+            "error_detection_auc": 0.8951781757773548,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.9526,
+            "macro_f1_when_answered": 0.9519
+          },
+          "reliability": [
+            [
+              0.5169703144457461,
+              0.6271186440677966,
+              59
+            ],
+            [
+              0.5749592082237623,
+              0.5454545454545454,
+              44
+            ],
+            [
+              0.6239957294572152,
+              0.6976744186046512,
+              43
+            ],
+            [
+              0.6738873241582851,
+              0.75,
+              48
+            ],
+            [
+              0.7252178731490859,
+              0.7,
+              30
+            ],
+            [
+              0.7775310480698127,
+              0.6607142857142857,
+              56
+            ],
+            [
+              0.828132192868449,
+              0.7872340425531915,
+              94
+            ],
+            [
+              0.8758578312104613,
+              0.7321428571428571,
+              56
+            ],
+            [
+              0.9241587103236737,
+              0.8243243243243243,
+              74
+            ],
+            [
+              0.9959441455746781,
+              0.9754695285550019,
+              5218
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.9526
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.9661,
+              "accuracy_when_answered": 0.9631
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.9249,
+              "accuracy_when_answered": 0.9734
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.9119,
+              "accuracy_when_answered": 0.9755
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.8712,
+              "accuracy_when_answered": 0.9842
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.8039,
+              "accuracy_when_answered": 0.99
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        },
+        "liar2": {
+          "raw": {
+            "n": 15616,
+            "accuracy": 0.6507,
+            "mean_confidence": 0.9075,
+            "ece": 0.2568,
+            "wrong_and_90pc_sure": 0.2125,
+            "error_detection_auc": 0.6558906423673923,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.6507,
+            "error_detection_auc_agreement": 0.6483616674991648,
+            "macro_f1_when_answered": 0.5706
+          },
+          "after_temperature": {
+            "n": 15616,
+            "accuracy": 0.6507,
+            "mean_confidence": 0.8752,
+            "ece": 0.2245,
+            "wrong_and_90pc_sure": 0.1895,
+            "error_detection_auc": 0.6558906423673923,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.6507,
+            "macro_f1_when_answered": 0.5706
+          },
+          "reliability": [
+            [
+              0.52278572610041,
+              0.5124792013311148,
+              601
+            ],
+            [
+              0.5752216864805665,
+              0.5258215962441315,
+              426
+            ],
+            [
+              0.6267600553030573,
+              0.46168958742632615,
+              509
+            ],
+            [
+              0.6736406350457237,
+              0.5226860254083484,
+              551
+            ],
+            [
+              0.7246477002404991,
+              0.5232558139534884,
+              430
+            ],
+            [
+              0.7766732888013732,
+              0.5294117647058824,
+              544
+            ],
+            [
+              0.8260846738167004,
+              0.5406758448060075,
+              799
+            ],
+            [
+              0.874824673935369,
+              0.5550161812297735,
+              618
+            ],
+            [
+              0.9277218378106329,
+              0.5853658536585366,
+              738
+            ],
+            [
+              0.9906985142654384,
+              0.7102884615384616,
+              10400
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.6507
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.8664,
+              "accuracy_when_answered": 0.6731
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.7132,
+              "accuracy_when_answered": 0.702
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.666,
+              "accuracy_when_answered": 0.7103
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.5053,
+              "accuracy_when_answered": 0.751
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.2797,
+              "accuracy_when_answered": 0.8294
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        },
+        "isot": {
+          "raw": {
+            "n": 38314,
+            "accuracy": 0.4805,
+            "mean_confidence": 0.9577,
+            "ece": 0.4772,
+            "wrong_and_90pc_sure": 0.4292,
+            "error_detection_auc": 0.7452453580554396,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.4805,
+            "error_detection_auc_agreement": 0.730750662659309,
+            "macro_f1_when_answered": 0.3707
+          },
+          "after_temperature": {
+            "n": 38314,
+            "accuracy": 0.4805,
+            "mean_confidence": 0.933,
+            "ece": 0.4525,
+            "wrong_and_90pc_sure": 0.4055,
+            "error_detection_auc": 0.7452453580554396,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.4805,
+            "macro_f1_when_answered": 0.3707
+          },
+          "reliability": [
+            [
+              0.5223142443815794,
+              0.46520874751491054,
+              503
+            ],
+            [
+              0.5748573712396439,
+              0.37270341207349084,
+              381
+            ],
+            [
+              0.6279078849215887,
+              0.4,
+              415
+            ],
+            [
+              0.6731409679872173,
+              0.3409090909090909,
+              616
+            ],
+            [
+              0.7260224396253611,
+              0.3252212389380531,
+              452
+            ],
+            [
+              0.777313096263512,
+              0.29158878504672897,
+              535
+            ],
+            [
+              0.8261784067244272,
+              0.2860215053763441,
+              1395
+            ],
+            [
+              0.8746178871856478,
+              0.2092426187419769,
+              779
+            ],
+            [
+              0.9275191458750276,
+              0.19772256728778467,
+              966
+            ],
+            [
+              0.9934770326360545,
+              0.5144397620228062,
+              32272
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.4805
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.95,
+              "accuracy_when_answered": 0.4851
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.8675,
+              "accuracy_when_answered": 0.5052
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.8423,
+              "accuracy_when_answered": 0.5144
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.7479,
+              "accuracy_when_answered": 0.5551
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.5446,
+              "accuracy_when_answered": 0.6576
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        },
+        "xfact_hi": {
+          "raw": {
+            "n": 1156,
+            "accuracy": 0.949,
+            "mean_confidence": 0.9696,
+            "ece": 0.0259,
+            "wrong_and_90pc_sure": 0.0208,
+            "error_detection_auc": 0.8832254376342259,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.949,
+            "error_detection_auc_agreement": 0.8961420206109111
+          },
+          "after_temperature": {
+            "n": 1156,
+            "accuracy": 0.949,
+            "mean_confidence": 0.9492,
+            "ece": 0.0094,
+            "wrong_and_90pc_sure": 0.0173,
+            "error_detection_auc": 0.8832254376342259,
+            "answered_share": 1.0,
+            "accuracy_when_answered": 0.949
+          },
+          "reliability": [
+            [
+              0.5144357225935285,
+              0.6,
+              15
+            ],
+            [
+              0.578236412955448,
+              0.75,
+              4
+            ],
+            [
+              0.6254028505936731,
+              0.25,
+              4
+            ],
+            [
+              0.674316743027669,
+              0.6111111111111112,
+              18
+            ],
+            [
+              0.7213377103590491,
+              0.8181818181818182,
+              11
+            ],
+            [
+              0.7781190713285469,
+              0.625,
+              8
+            ],
+            [
+              0.8261197638296937,
+              0.7,
+              30
+            ],
+            [
+              0.8767920413790801,
+              0.7894736842105263,
+              19
+            ],
+            [
+              0.9273061901106288,
+              0.7894736842105263,
+              19
+            ],
+            [
+              0.9950758504080376,
+              0.980544747081712,
+              1028
+            ]
+          ],
+          "sweep": [
+            {
+              "tau": 0.5,
+              "answered_share": 1.0,
+              "accuracy_when_answered": 0.949
+            },
+            {
+              "tau": 0.7,
+              "answered_share": 0.9645,
+              "accuracy_when_answered": 0.9623
+            },
+            {
+              "tau": 0.9,
+              "answered_share": 0.9057,
+              "accuracy_when_answered": 0.9771
+            },
+            {
+              "tau": 0.95,
+              "answered_share": 0.8893,
+              "accuracy_when_answered": 0.9805
+            },
+            {
+              "tau": 0.99,
+              "answered_share": 0.8382,
+              "accuracy_when_answered": 0.9825
+            },
+            {
+              "tau": 0.995,
+              "answered_share": 0.7344,
+              "accuracy_when_answered": 0.9929
+            },
+            {
+              "tau": 0.999,
+              "answered_share": 0.0,
+              "accuracy_when_answered": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

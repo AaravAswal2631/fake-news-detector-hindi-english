@@ -1,0 +1,49 @@
+{
+  "model": "char_svm",
+  "trained_on": "en",
+  "seed": 42,
+  "train_rows": 15817,
+  "setting": 0.3,
+  "tests": {
+    "hi": {
+      "n": 2333,
+      "fake_share": 0.3969,
+      "accuracy": 0.5632,
+      "precision_fake": 0.3857,
+      "recall_fake": 0.1695,
+      "f1_fake": 0.2356,
+      "macro_f1": 0.4649,
+      "roc_auc": 0.6902,
+      "confusion": [
+        [
+          1157,
+          250
+        ],
+        [
+          769,
+          157
+        ]
+      ]
+    },
+    "en": {
+      "n": 3389,
+      "fake_share": 0.4641,
+      "accuracy": 0.9112,
+      "precision_fake": 0.8936,
+      "recall_fake": 0.918,
+      "f1_fake": 0.9056,
+      "macro_f1": 0.9109,
+      "roc_auc": 0.9675,
+      "confusion": [
+        [
+          1644,
+          172
+        ],
+        [
+          129,
+          1444
+        ]
+      ]
+    }
+  }
+}
