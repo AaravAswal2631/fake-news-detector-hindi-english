@@ -5,8 +5,7 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 > This system estimates whether text resembles known misinformation.
 > It does **not** establish whether a claim is true.
 
-**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) and Stage 3 (classical baselines) complete.
-Transformers (Stage 4) are next.
+**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) and Stage 4 (MuRIL, XLM-R, leave-one-source-out) complete.
 
 ## Setup (Windows, Python 3.12)
 
@@ -62,3 +61,12 @@ Results and remaining weaknesses: [docs/dataset_build_findings.md](docs/dataset_
 ```
 
 Results and what they mean: [docs/classical_findings.md](docs/classical_findings.md).
+
+## Transformers and leave-one-source-out (Stage 4)
+
+```powershell
+.\.venv\Scripts\python.exe -I -m fnd.train_transformer --model muril   # then --model xlmr, then --aggregate
+.\.venv\Scripts\python.exe -I -m fnd.loso
+```
+
+Results and limits: [docs/transformer_findings.md](docs/transformer_findings.md). Needs a CUDA GPU (about 13 to 19 min per run on an RTX 4070 Laptop).

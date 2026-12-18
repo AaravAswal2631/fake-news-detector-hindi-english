@@ -23,3 +23,10 @@ transformers:     # "revision" locks the exact version of the weights
 training:
   max_length: 128   # tokens per text; our data is short claims and headlines
   batch_size: 16
+  epochs: 3
+  learning_rate: 2.0e-5     # standard for fine-tuning base-size models
+  weight_decay: 0.01
+  warmup_share: 0.06        # learning rate rises for the first 6% of steps, then falls linearly
+  eval_batch_size: 64
+  seeds: [42, 43, 44]       # each model is trained once per seed; we report mean and spread
+  outside_isot_words: 60    # ISOT articles are long; use their opening, as for the classical models

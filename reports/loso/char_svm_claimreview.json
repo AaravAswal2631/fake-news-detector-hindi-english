@@ -1,0 +1,69 @@
+{
+  "model": "char_svm",
+  "held_out": "claimreview",
+  "seed": 42,
+  "train_rows": 18871,
+  "setting": 1,
+  "held_out_metrics": {
+    "n": 11200,
+    "fake_share": 0.9451,
+    "accuracy": 0.5041,
+    "precision_fake": 0.9683,
+    "recall_fake": 0.4914,
+    "f1_fake": 0.6519,
+    "macro_f1": 0.395,
+    "roc_auc": 0.6564,
+    "confusion": [
+      [
+        445,
+        170
+      ],
+      [
+        5384,
+        5201
+      ]
+    ],
+    "by_language": {
+      "en": {
+        "n": 6609,
+        "fake_share": 0.9079,
+        "accuracy": 0.5368,
+        "precision_fake": 0.949,
+        "recall_fake": 0.5177,
+        "f1_fake": 0.6699,
+        "macro_f1": 0.447,
+        "roc_auc": 0.6743,
+        "confusion": [
+          [
+            442,
+            167
+          ],
+          [
+            2894,
+            3106
+          ]
+        ]
+      },
+      "hi": {
+        "n": 4591,
+        "fake_share": 0.9987,
+        "accuracy": 0.457,
+        "precision_fake": 0.9986,
+        "recall_fake": 0.4569,
+        "f1_fake": 0.627,
+        "macro_f1": 0.3147,
+        "roc_auc": 0.4862,
+        "confusion": [
+          [
+            3,
+            3
+          ],
+          [
+            2490,
+            2095
+          ]
+        ]
+      }
+    }
+  }
+}

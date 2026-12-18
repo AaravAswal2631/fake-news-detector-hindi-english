@@ -1,0 +1,27 @@
+{
+  "model": "char_svm",
+  "held_out": "constraint_en",
+  "seed": 42,
+  "train_rows": 19720,
+  "setting": 0.3,
+  "held_out_metrics": {
+    "n": 9986,
+    "fake_share": 0.4494,
+    "accuracy": 0.5993,
+    "precision_fake": 0.5401,
+    "recall_fake": 0.7315,
+    "f1_fake": 0.6214,
+    "macro_f1": 0.598,
+    "roc_auc": 0.6889,
+    "confusion": [
+      [
+        2702,
+        2796
+      ],
+      [
+        1205,
+        3283
+      ]
+    ]
+  }
+}

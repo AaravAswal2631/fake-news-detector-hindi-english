@@ -1,0 +1,49 @@
+{
+  "model": "muril",
+  "held_out": "constraint_en",
+  "seed": 42,
+  "train_rows": 19720,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.358,
+      "val_macro_f1": 0.937,
+      "seconds": 223.4,
+      "kept": false
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1756,
+      "val_macro_f1": 0.9441,
+      "seconds": 224.3,
+      "kept": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1133,
+      "val_macro_f1": 0.9454,
+      "seconds": 222.9,
+      "kept": true
+    }
+  ],
+  "held_out_metrics": {
+    "n": 9986,
+    "fake_share": 0.4494,
+    "accuracy": 0.5844,
+    "precision_fake": 0.5232,
+    "recall_fake": 0.8494,
+    "f1_fake": 0.6475,
+    "macro_f1": 0.5707,
+    "roc_auc": 0.7595,
+    "confusion": [
+      [
+        2024,
+        3474
+      ],
+      [
+        676,
+        3812
+      ]
+    ]
+  }
+}

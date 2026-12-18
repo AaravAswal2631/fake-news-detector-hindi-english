@@ -1,0 +1,13 @@
+{
+  "model": "char_svm",
+  "held_out": "ifnd",
+  "seed": 42,
+  "train_rows": 22511,
+  "setting": 0.3,
+  "held_out_metrics": {
+    "n": 6000,
+    "fake_share": 0.0,
+    "accuracy": 0.162,
+    "recall_real": 0.162
+  }
+}

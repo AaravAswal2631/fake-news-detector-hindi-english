@@ -1,0 +1,13 @@
+{
+  "model": "char_svm",
+  "held_out": "bsakash_real",
+  "seed": 42,
+  "train_rows": 23120,
+  "setting": 0.3,
+  "held_out_metrics": {
+    "n": 5130,
+    "fake_share": 0.0,
+    "accuracy": 0.5526,
+    "recall_real": 0.5526
+  }
+}

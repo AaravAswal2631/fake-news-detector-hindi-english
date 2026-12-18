@@ -1,0 +1,232 @@
+{
+  "model": "xlmr",
+  "seed": 43,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.363,
+      "val_macro_f1": 0.9154,
+      "seconds": 339.7,
+      "kept": false
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1918,
+      "val_macro_f1": 0.939,
+      "seconds": 338.6,
+      "kept": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1312,
+      "val_macro_f1": 0.9416,
+      "seconds": 340.0,
+      "kept": true
+    }
+  ],
+  "outside": {
+    "liar2": {
+      "n": 15616,
+      "fake_share": 0.6158,
+      "accuracy": 0.64,
+      "precision_fake": 0.6596,
+      "recall_fake": 0.8586,
+      "f1_fake": 0.746,
+      "macro_f1": 0.564,
+      "roc_auc": 0.6747,
+      "confusion": [
+        [
+          1737,
+          4262
+        ],
+        [
+          1360,
+          8257
+        ]
+      ]
+    },
+    "xfact_hi": {
+      "n": 1156,
+      "fake_share": 1.0,
+      "accuracy": 0.9369,
+      "recall_fake": 0.9369
+    },
+    "isot": {
+      "n": 38314,
+      "fake_share": 0.4539,
+      "accuracy": 0.4654,
+      "precision_fake": 0.4588,
+      "recall_fake": 0.9886,
+      "f1_fake": 0.6267,
+      "macro_f1": 0.3427,
+      "roc_auc": 0.766,
+      "confusion": [
+        [
+          639,
+          20283
+        ],
+        [
+          199,
+          17193
+        ]
+      ]
+    }
+  },
+  "val": {
+    "n": 5724,
+    "fake_share": 0.4368,
+    "accuracy": 0.9425,
+    "precision_fake": 0.9344,
+    "recall_fake": 0.934,
+    "f1_fake": 0.9342,
+    "macro_f1": 0.9416,
+    "roc_auc": 0.9853,
+    "confusion": [
+      [
+        3060,
+        164
+      ],
+      [
+        165,
+        2335
+      ]
+    ]
+  },
+  "test": {
+    "n": 5722,
+    "fake_share": 0.4367,
+    "accuracy": 0.9434,
+    "precision_fake": 0.924,
+    "recall_fake": 0.9484,
+    "f1_fake": 0.936,
+    "macro_f1": 0.9426,
+    "roc_auc": 0.9852,
+    "confusion": [
+      [
+        3028,
+        195
+      ],
+      [
+        129,
+        2370
+      ]
+    ]
+  },
+  "test_by_language": {
+    "en": {
+      "n": 3389,
+      "fake_share": 0.4641,
+      "accuracy": 0.9431,
+      "precision_fake": 0.927,
+      "recall_fake": 0.9523,
+      "f1_fake": 0.9395,
+      "macro_f1": 0.9429,
+      "roc_auc": 0.9843,
+      "confusion": [
+        [
+          1698,
+          118
+        ],
+        [
+          75,
+          1498
+        ]
+      ]
+    },
+    "hi": {
+      "n": 2333,
+      "fake_share": 0.3969,
+      "accuracy": 0.9438,
+      "precision_fake": 0.9189,
+      "recall_fake": 0.9417,
+      "f1_fake": 0.9301,
+      "macro_f1": 0.9416,
+      "roc_auc": 0.9864,
+      "confusion": [
+        [
+          1330,
+          77
+        ],
+        [
+          54,
+          872
+        ]
+      ]
+    }
+  },
+  "test_by_source": {
+    "bsakash_real": {
+      "n": 769,
+      "fake_share": 0.0,
+      "accuracy": 0.9753,
+      "recall_real": 0.9753
+    },
+    "claimreview": {
+      "n": 1680,
+      "fake_share": 0.9446,
+      "accuracy": 0.9238,
+      "precision_fake": 0.9703,
+      "recall_fake": 0.9483,
+      "f1_fake": 0.9592,
+      "macro_f1": 0.6913,
+      "roc_auc": 0.8684,
+      "confusion": [
+        [
+          47,
+          46
+        ],
+        [
+          82,
+          1505
+        ]
+      ]
+    },
+    "constraint_en": {
+      "n": 1497,
+      "fake_share": 0.4496,
+      "accuracy": 0.9593,
+      "precision_fake": 0.9513,
+      "recall_fake": 0.9584,
+      "f1_fake": 0.9548,
+      "macro_f1": 0.9589,
+      "roc_auc": 0.9928,
+      "confusion": [
+        [
+          791,
+          33
+        ],
+        [
+          28,
+          645
+        ]
+      ]
+    },
+    "constraint_hi": {
+      "n": 876,
+      "fake_share": 0.2728,
+      "accuracy": 0.9132,
+      "precision_fake": 0.7942,
+      "recall_fake": 0.9205,
+      "f1_fake": 0.8527,
+      "macro_f1": 0.8956,
+      "roc_auc": 0.9691,
+      "confusion": [
+        [
+          580,
+          57
+        ],
+        [
+          19,
+          220
+        ]
+      ]
+    },
+    "ifnd": {
+      "n": 900,
+      "fake_share": 0.0,
+      "accuracy": 0.9556,
+      "recall_real": 0.9556
+    }
+  },
+  "seconds": 1118.3
+}

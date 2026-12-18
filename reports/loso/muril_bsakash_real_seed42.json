@@ -1,0 +1,35 @@
+{
+  "model": "muril",
+  "held_out": "bsakash_real",
+  "seed": 42,
+  "train_rows": 23120,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3665,
+      "val_macro_f1": 0.9223,
+      "seconds": 203.0,
+      "kept": false
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1771,
+      "val_macro_f1": 0.937,
+      "seconds": 203.9,
+      "kept": false
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1085,
+      "val_macro_f1": 0.9406,
+      "seconds": 204.4,
+      "kept": true
+    }
+  ],
+  "held_out_metrics": {
+    "n": 5130,
+    "fake_share": 0.0,
+    "accuracy": 0.7487,
+    "recall_real": 0.7487
+  }
+}
