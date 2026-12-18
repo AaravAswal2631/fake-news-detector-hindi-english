@@ -5,7 +5,7 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 > This system estimates whether text resembles known misinformation.
 > It does **not** establish whether a claim is true.
 
-**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) Stage 4 (MuRIL, XLM-R, leave-one-source-out) Stage 5 (robustness checks) Stage 6 (predictor, explanations, similar-claim search) and Stage 7 (website) complete.
+**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) Stage 4 (MuRIL, XLM-R, leave-one-source-out) Stage 5 (robustness checks) Stage 6 (predictor, explanations, similar-claim search) Stage 7 (website) and Stage 8 (report, slides, viva material) complete.
 
 ## Setup (Windows, Python 3.12)
 
@@ -105,3 +105,12 @@ Then open <http://127.0.0.1:8000>. It listens on this computer only. Loading the
 - The link feature downloads a page on the server, so it is protected against server-side request forgery (internal addresses, redirects, DNS tricks, size and time limits). See [docs/stage7_findings.md](docs/stage7_findings.md).
 - Text you enter is analysed in memory and never stored or logged.
 - The Results page reads its numbers from the files in `reports/`.
+
+## Report, presentation and viva material (Stage 8)
+
+- [docs/report_outline.md](docs/report_outline.md): section-by-section report plan with the evidence file for each section.
+- [docs/slides_outline.md](docs/slides_outline.md): 14 slides and a 2-minute demo script.
+- [docs/viva_qa.md](docs/viva_qa.md): 30 likely questions with short answers.
+- [docs/limitations_and_risks.md](docs/limitations_and_risks.md): limitations, ethics and risks, each with its evidence.
+
+Per-stage findings: `docs/data_audit_findings.md`, `dataset_build_findings.md`, `classical_findings.md`, `transformer_findings.md`, `stage5_findings.md`, `stage6_findings.md`, `stage7_findings.md`.
