@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home · Fake News Detector</title>
+  <meta name="description" content="A student project that checks Hindi and English headlines and claims, explains its answer and finds similar fact-checked claims.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d4ed8"/><circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M19 19l6 6" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg><span data-i18n="brand">Fake News Detector</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/" aria-current="page" data-i18n="nav.home">Home</a>
+        <a href="/detector" data-i18n="nav.detector">Detector</a>
+        <a href="/results" data-i18n="nav.results">Results</a>
+        <a href="/how-it-works" data-i18n="nav.how">How it works</a>
+        <a href="/about" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
+        <button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1 data-i18n="home.h1">Check a headline or a claim, and see why the model answered the way it did</h1>
+    <p class="lead" data-i18n="home.lead">Paste a short news headline, a social-media post or a link, in Hindi or English. You get a verdict, how sure the model is, the words that pushed it, and similar claims that fact-checkers have already looked at.</p>
+    <p><a class="btn" href="/detector" data-i18n="home.cta">Try the detector</a> <a class="btn secondary" href="/how-it-works" data-i18n="home.cta2">How it works</a></p>
+    <div class="callout" role="note"><strong data-i18n="home.warn.t">Read this first</strong><span data-i18n="home.warn.b">This tool does not check facts. It learned what false claims and real headlines usually look like. On text from sources it has never seen, it is often wrong, and sometimes confidently wrong. Use it as a hint, never as proof.</span></div>
+    <div class="grid">
+      <section class="card"><h3 data-i18n="home.c1.t">A careful verdict</h3><p data-i18n="home.c1.b">Likely fake, likely real, or not sure. When the model is not confident enough, it says so instead of guessing.</p></section>
+      <section class="card"><h3 data-i18n="home.c2.t">The words behind it</h3><p data-i18n="home.c2.b">We remove each word in turn and see how the answer moves. Words that clearly pushed the answer are highlighted. If no word stands out, we say that.</p></section>
+      <section class="card"><h3 data-i18n="home.c3.t">Similar fact-checked claims</h3><p data-i18n="home.c3.b">We search about 48,000 claims rated by fact-checkers. A close match is often more useful than the verdict, because a person has already checked it.</p></section>
+    </div>
+    <h2 data-i18n="home.nums">The project in numbers</h2>
+    <div class="stat-row">
+      <div class="stat"><b>0.94</b><span data-i18n="home.n1">macro-F1 on our own test split (MuRIL, 3 runs)</span></div>
+      <div class="stat"><b>0.58</b><span data-i18n="home.n2">macro-F1 on LIAR2, a different source: the honest number</span></div>
+      <div class="stat"><b>38,000+</b><span data-i18n="home.n3">labelled Hindi and English texts from 5 sources (train, validation and test)</span></div>
+    </div>
+    <p class="muted" data-i18n="home.nums.note">The gap between the first two numbers is the main finding of this project. See the Results page.</p>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <span data-i18n="footer">A minor project (B.Tech CSE, AI/ML, SRM IST). It judges how a text looks, not whether it is true. Do not rely on it for important decisions.</span>
+  </div></footer>
+  <script src="/static/js/i18n.js" defer></script>
+  <script src="/static/js/common.js" defer></script>
+</body>
+</html>

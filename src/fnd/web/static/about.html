@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Fake News Detector</title>
+  <meta name="description" content="A student project that checks Hindi and English headlines and claims, explains its answer and finds similar fact-checked claims.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d4ed8"/><circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M19 19l6 6" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg><span data-i18n="brand">Fake News Detector</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/" data-i18n="nav.home">Home</a>
+        <a href="/detector" data-i18n="nav.detector">Detector</a>
+        <a href="/results" data-i18n="nav.results">Results</a>
+        <a href="/how-it-works" data-i18n="nav.how">How it works</a>
+        <a href="/about" aria-current="page" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
+        <button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1 data-i18n="about.h1">About this project</h1>
+    <p class="lead" data-i18n="about.lead">“Fake News and Misinformation Detector for Hindi and English” is a third-year minor project (B.Tech CSE, AI/ML, SRM IST). The code, the evaluation and this site were built stage by stage, and every number is reproducible from the repository.</p>
+    <h2 data-i18n="about.lim.h">Limits you should know</h2>
+    <ul>
+      <li data-i18n="about.lim1">The model recognises how a text looks (a fact-checked claim versus a news headline), not whether it is true. In our data the source of a text predicts its label, and the model partly learned that.</li>
+      <li data-i18n="about.lim2">On data from sources it did not train on, accuracy falls to about 0.58 macro-F1 (LIAR2). On one held-out source it was right only 22% of the time.</li>
+      <li data-i18n="about.lim3">Its confidence on unfamiliar sources is too high. “Not sure” reduces this but does not remove it.</li>
+      <li data-i18n="about.lim4">It reads headlines and short claims. Long articles and Hinglish are not supported.</li>
+      <li data-i18n="about.lim5">No hand-collected test set exists yet. Our own collected test items will be added later.</li>
+      <li data-i18n="about.lim6">The similar-claim search works within one language only, and covers a small share of everyday posts.</li>
+    </ul>
+    <h2 data-i18n="about.priv.h">Privacy</h2>
+    <p data-i18n="about.priv.b">Text and links you enter are analysed in memory and are not saved or logged. For a link, the server downloads that page once; it refuses private and internal addresses. Your language choice is kept only in your own browser.</p>
+    <h2 data-i18n="about.data.h">Data and models</h2>
+    <ul>
+      <li>CONSTRAINT-2021 (Hindi hostility posts; English COVID-19 posts), the Hindi Fake News Detection Dataset (Akash et al.), IFND (Sharma and Garg), X-Fact (Gupta and Srikumar), LIAR2 (Xu and Kechadi), ISOT (University of Victoria), and the Google Fact Check Tools ClaimReview feed (claims belong to their fact-checking publishers).</li>
+      <li>MuRIL (google/muril-base-cased) and XLM-RoBERTa (FacebookAI/xlm-roberta-base).</li>
+      <li data-i18n="about.data.lic">Several datasets allow research use only. This project is for study and is not a product.</li>
+    </ul>
+    <h2 data-i18n="about.ui.h">About the Hindi interface</h2>
+    <p data-i18n="about.ui.b">The Hindi text of this site was written by the project author and has not been reviewed by a professional translator. Corrections are welcome.</p>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <span data-i18n="footer">A minor project (B.Tech CSE, AI/ML, SRM IST). It judges how a text looks, not whether it is true. Do not rely on it for important decisions.</span>
+  </div></footer>
+  <script src="/static/js/i18n.js" defer></script>
+  <script src="/static/js/common.js" defer></script>
+</body>
+</html>

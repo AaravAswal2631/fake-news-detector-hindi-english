@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How it works · Fake News Detector</title>
+  <meta name="description" content="A student project that checks Hindi and English headlines and claims, explains its answer and finds similar fact-checked claims.">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d4ed8"/><circle cx="14" cy="14" r="6.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M19 19l6 6" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg><span data-i18n="brand">Fake News Detector</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/" data-i18n="nav.home">Home</a>
+        <a href="/detector" data-i18n="nav.detector">Detector</a>
+        <a href="/results" data-i18n="nav.results">Results</a>
+        <a href="/how-it-works" aria-current="page" data-i18n="nav.how">How it works</a>
+        <a href="/about" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
+        <button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिन्दी</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <h1 data-i18n="how.h1">How it works</h1>
+    <ol class="steps">
+      <li><div><h3 data-i18n="how.s1.t">Clean the text</h3><p data-i18n="how.s1.b">Links, hashtags, emojis and extra spaces are removed, and the full stop at the end is dropped, because in our data even that small mark gave away the label.</p></div></li>
+      <li><div><h3 data-i18n="how.s2.t">Detect the language</h3><p data-i18n="how.s2.b">The model knows Hindi in Devanagari script and English. Hindi typed in English letters (Hinglish) and other languages are refused with a clear message instead of a bad guess.</p></div></li>
+      <li><div><h3 data-i18n="how.s3.t">Ask the model</h3><p data-i18n="how.s3.b">MuRIL, a language model pre-trained on Indian languages, was fine-tuned on about 26,700 labelled Hindi and English texts. It outputs a probability that the text is fake.</p></div></li>
+      <li><div><h3 data-i18n="how.s4.t">Say “not sure” when unsure</h3><p data-i18n="how.s4.b">The verdict is “likely fake” or “likely real” only if the model is at least 99% confident. Otherwise it answers “not sure”. We picked 99% after looking at test results from another source, so it is a reasoned choice, not a perfect one.</p></div></li>
+      <li><div><h3 data-i18n="how.s5.t">Show the words that mattered</h3><p data-i18n="how.s5.b">We remove each word in turn and measure how much the answer changes. If removing the top words usually flips the answer, they really mattered; in our tests this happened about 76% of the time against about 10% for random words. Many texts have no single standout word, and then we say so.</p></div></li>
+      <li><div><h3 data-i18n="how.s6.t">Search fact-checked claims</h3><p data-i18n="how.s6.b">The text is compared, by matching letter patterns, with about 48,000 claims that fact-checkers have rated. Matches below 60% similarity are hidden. In our hand check, matches at 70% or above were all the same claim. A match does not prove your text is false: a real news report can match a rumour about the same event.</p></div></li>
+    </ol>
+    <h2 data-i18n="how.gl">Words used in this project</h2>
+    <dl class="glossary">
+      <dt data-i18n="gl.f1.t">Macro-F1</dt><dd data-i18n="gl.f1.b">A score from 0 to 1 that averages how well the model does on fake texts and on real texts, so a model cannot look good by always guessing the larger group.</dd>
+      <dt data-i18n="gl.cal.t">Calibration</dt><dd data-i18n="gl.cal.b">Whether “90% sure” really means right 90% of the time.</dd>
+      <dt data-i18n="gl.ft.t">Fine-tuning</dt><dd data-i18n="gl.ft.b">Taking a language model that already reads text well and training it a little more on our labelled examples.</dd>
+      <dt data-i18n="gl.oos.t">Different source</dt><dd data-i18n="gl.oos.b">Text collected by other people from other websites. It is the fair test of whether the model learned something general.</dd>
+    </dl>
+  </main>
+  <footer class="site-footer"><div class="wrap">
+    <span data-i18n="footer">A minor project (B.Tech CSE, AI/ML, SRM IST). It judges how a text looks, not whether it is true. Do not rely on it for important decisions.</span>
+  </div></footer>
+  <script src="/static/js/i18n.js" defer></script>
+  <script src="/static/js/common.js" defer></script>
+</body>
+</html>

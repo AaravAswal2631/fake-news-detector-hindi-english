@@ -5,7 +5,7 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 > This system estimates whether text resembles known misinformation.
 > It does **not** establish whether a claim is true.
 
-**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) Stage 4 (MuRIL, XLM-R, leave-one-source-out) Stage 5 (robustness checks) and Stage 6 (predictor, explanations, similar-claim search) complete.
+**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) Stage 4 (MuRIL, XLM-R, leave-one-source-out) Stage 5 (robustness checks) Stage 6 (predictor, explanations, similar-claim search) and Stage 7 (website) complete.
 
 ## Setup (Windows, Python 3.12)
 
@@ -92,3 +92,16 @@ Results and what they mean: [docs/stage5_findings.md](docs/stage5_findings.md).
 
 Results, the hand-judged precision of the search, and what they mean: [docs/stage6_findings.md](docs/stage6_findings.md).
 The predictor (`fnd.predict.Detector`) runs on a CPU as well (about 0.03 s per text).
+
+## The website (Stage 7)
+
+```powershell
+.\.venv\Scripts\python.exe -I -m fnd.web
+```
+
+Then open <http://127.0.0.1:8000>. It listens on this computer only. Loading the model takes a few seconds. Pages: Home, Detector, Results, How it works, About, with an English / Hindi switch. Without the model files the pages still open and the detector says the model is unavailable.
+
+- Text and link checks, verdict with a "not sure" band, highlighted words (only when one clearly stands out), similar fact-checked claims.
+- The link feature downloads a page on the server, so it is protected against server-side request forgery (internal addresses, redirects, DNS tricks, size and time limits). See [docs/stage7_findings.md](docs/stage7_findings.md).
+- Text you enter is analysed in memory and never stored or logged.
+- The Results page reads its numbers from the files in `reports/`.
