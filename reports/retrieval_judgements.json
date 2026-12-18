@@ -1,0 +1,641 @@
+[
+ {
+  "band": "en 0.30-0.40",
+  "similarity": 0.33,
+  "source": "ifnd",
+  "query": "IIT Roorkee scientists predict FDA-approved commercial drugs through AI to tackle COVID-19",
+  "match": "Cancr Guard is an FDA-approved product",
+  "rating": "Fake",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.30-0.40",
+  "similarity": 0.321,
+  "source": "constraint_en",
+  "query": ". finds steps that help slow the spread of COVID19 may also reduce flu if widely practiced. Report emphasizes flu vaccination remains the best protection against flu. Getting a flu vaccine is more imp",
+  "match": "Any form of vaccination after COVID19 vaccination can be life threatening",
+  "rating": "Misleading",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.30-0.40",
+  "similarity": 0.386,
+  "source": "ifnd",
+  "query": "Ghaziabad orders sealing border with Delhi again over rising Coronavirus cases",
+  "match": "All employees of Punjab National Bank in Loni in Ghaziabad have tested positive for coronavirus",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.30-0.40",
+  "similarity": 0.322,
+  "source": "ifnd",
+  "query": "Prepare to fight coalitions like we did in Bihar: says Nadda in Uttarakhand",
+  "match": "Images of recent forest fires in Uttarakhand",
+  "rating": "MISLEADING",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.30-0.40",
+  "similarity": 0.387,
+  "source": "ifnd",
+  "query": "2 Jaish men held, were on way to PoK: Delhi Police",
+  "match": "Delhi police beating children in Delhi",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.30-0.40",
+  "similarity": 0.308,
+  "source": "constraint_en",
+  "query": "Our daily update is published. We've now tracked 19.8 million tests up ~547k from yesterday close to yesterday's all-time high. Note that we can only track tests that a state reports. For details see",
+  "match": "This girl child missing from yesterday",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.30-0.40",
+  "similarity": 0.308,
+  "source": "constraint_en",
+  "query": "Daily mortality growth rate declined by ~ 6.1 % points and hospitalization growth rate declined by ~ 8.4 % points In states with Stay At Home Orders",
+  "match": "\"We continue to see hospitalizations decline\" in Oklahoma",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.40-0.50",
+  "similarity": 0.401,
+  "source": "ifnd",
+  "query": "Congress and INLD MLAs come to blows with shoes inside Haryana assembly",
+  "match": "The video shows RSS rally in Haryana ahead of 2024 assembly elections",
+  "rating": "Misleading",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.40-0.50",
+  "similarity": 0.424,
+  "source": "constraint_en",
+  "query": "Ted Kaczynski Finds Rebirth and New Relevance in Shadow of Coronavirus Pandemic coronavirus covid19 online",
+  "match": "The coronavirus is fake",
+  "rating": "The claim is false - coronavirus does ex",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.40-0.50",
+  "similarity": 0.464,
+  "source": "constraint_en",
+  "query": "Writer sees book sales soar as coronavirus spreads duncanwhitehead coronavirus",
+  "match": "The coronavirus is fake",
+  "rating": "The claim is false - coronavirus does ex",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.40-0.50",
+  "similarity": 0.431,
+  "source": "constraint_en",
+  "query": "Look at Texas though. We see the rise in cases outpacing the rise in testing. Hospitalizations are also increasing",
+  "match": "Vaccinations are causing a rise on positive COVID-19 cases and hospitalizations",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.40-0.50",
+  "similarity": 0.434,
+  "source": "constraint_en",
+  "query": "Covaxin, India's indigenous Covid19 vaccine is developed by in collaboration with . Preclinical studies with small and large animals successfully completed. Phase 1 human clinical trial completed. Pha",
+  "match": "COVID-19 vaccines have not completed undergoing clinical trials",
+  "rating": "Needs context",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.40-0.50",
+  "similarity": 0.444,
+  "source": "constraint_en",
+  "query": "Coronavirus cases reported in Rome Georgia",
+  "match": "The coronavirus is fake",
+  "rating": "The claim is false - coronavirus does ex",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.40-0.50",
+  "similarity": 0.433,
+  "source": "constraint_en",
+  "query": "Wuhan Property Prices Take A Dive china coronavirus property wuhan",
+  "match": "Video shows Wuhan market in China where coronavirus originated",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.50-0.60",
+  "similarity": 0.599,
+  "source": "constraint_en",
+  "query": "Pakistan Prime Minister Imran Khan's wife has been tested positive for coronavirus",
+  "match": "Pakistani Prime Minister Imran Khan Has Been Shot at",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.50-0.60",
+  "similarity": 0.517,
+  "source": "constraint_en",
+  "query": "COVID-19 is sparing essential workers",
+  "match": "FEMA is giving essential workers $1,000",
+  "rating": "Pants on Fire",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.50-0.60",
+  "similarity": 0.528,
+  "source": "constraint_en",
+  "query": "President of the United States of America Donald Trump tested positive for COVID-19",
+  "match": "President Donald Trump's positive COVID-19 test result might be a 'con' job",
+  "rating": "False",
+  "judgement": "same_event"
+ },
+ {
+  "band": "en 0.50-0.60",
+  "similarity": 0.523,
+  "source": "constraint_en",
+  "query": "New finds people stayed home more during the early months of the COVID19 pandemic when stay-at-home orders were in place. People began to leave home as stay-at-home orders ended even if orders in thei",
+  "match": "Stay-at-home orders \"actually are the law of these states.\"",
+  "rating": "Mostly True",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.50-0.60",
+  "similarity": 0.525,
+  "source": "constraint_en",
+  "query": "False: 's claim that the reason COVID-19 cases are going up in Wisconsin is \"because the testing is going up.\"",
+  "match": "\"The (COVID-19) cases are going up, but it's because the testing is going up.\"",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.50-0.60",
+  "similarity": 0.562,
+  "source": "constraint_en",
+  "query": "\"Jackie Chan quarantined with suspected coronavirus",
+  "match": "Suspected coronavirus passenger quarantined at the Kenyatta National Hospital",
+  "rating": "TRUE",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.50-0.60",
+  "similarity": 0.515,
+  "source": "constraint_en",
+  "query": "Man Has Gone To Live In Parallel Universe alcohol coronavirus whisky",
+  "match": "NASA found a parallel universe",
+  "rating": "Partly false",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.60-0.70",
+  "similarity": 0.689,
+  "source": "constraint_en",
+  "query": "In pushing for children to go back to school Trump said they are \"almost immune from this disease.\" That's wrong scientists say. Children get less severe COVID-19 cases but they are not almost immune",
+  "match": "Children are \"almost immune from this disease.\"",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.60-0.70",
+  "similarity": 0.668,
+  "source": "constraint_en",
+  "query": "Muslim man in Dehradun spitting to spread coronavirus",
+  "match": "Video of a Muslim man spitting into the food packages to spread coronavirus",
+  "rating": "FALSE",
+  "judgement": "same_event"
+ },
+ {
+  "band": "en 0.60-0.70",
+  "similarity": 0.601,
+  "source": "constraint_en",
+  "query": "_Claim that Indian Prime minister Modi said one crore (10 million) COVID-19 positive patients have been treated for free._",
+  "match": "PM Narendra Modi said 1 crore COVID-19 patients have been treated for free in India",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.60-0.70",
+  "similarity": 0.614,
+  "source": "constraint_en",
+  "query": "The mass vaccination was started just this morning and the first 7 children who received it died on the spot",
+  "match": "\"Mass vaccination for COVID-19 in Senegal was started yesterday (4/8) and the first 7 CHILDREN who received it DIED on the spot.\"",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.60-0.70",
+  "similarity": 0.664,
+  "source": "constraint_en",
+  "query": "Woman committed suicide due to the coronavirus lockdown",
+  "match": "Surat labour committed suicide due to covid 19 lockdown",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "en 0.60-0.70",
+  "similarity": 0.695,
+  "source": "constraint_en",
+  "query": "\"Take a few sips of water every 15 minutes at least ... drinking water or other liquids will wash\" the coronavirus \"down through your throat and into the stomach. Once there, your stomach acid will ki",
+  "match": "If the coronavirus gets in your mouth, \"drinking water or other liquids will WASH them down through your esophagus and into the stomach. Once there in tummy ... your stomach ACID will kill all the vir",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.60-0.70",
+  "similarity": 0.637,
+  "source": "constraint_en",
+  "query": "New vaccine can help cure coronavirus in three hours",
+  "match": "US Scientists develop coronavirus vaccine which can cure people in three hours",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.70-0.85",
+  "similarity": 0.733,
+  "source": "constraint_en",
+  "query": "cientists have found a cure for coronavirus and that it is the drinking of bitter gourd juice causing the virus to fade away in two hours is making rounds on social media",
+  "match": "Scientists have found that drinking bitter gourd juice can cure Coronavirus",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.70-0.85",
+  "similarity": 0.754,
+  "source": "constraint_en",
+  "query": "Bill & Melinda Gates Foundation building says \"Center for Global Human Population Reduction\" on its front",
+  "match": "A photo shows a \"Center for Global Population Reduction\" at the Bill & Melinda Gates Foundation headquarters",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.70-0.85",
+  "similarity": 0.778,
+  "source": "constraint_en",
+  "query": "Meme shows Florida Surgeon General saying: Everyone should STOP wearing masks as they have now been found to be harmful to your health",
+  "match": "\"The Florida Surgeon General has issued a Public Health Advisory. Everyone should STOP wearing masks as they have now been found to be harmful to your health.\"",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.70-0.85",
+  "similarity": 0.722,
+  "source": "constraint_en",
+  "query": "Bill Gates helped fund a patent for coronavirus",
+  "match": "Bill Gates owns a patent on coronavirus",
+  "rating": "This claim is false",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.70-0.85",
+  "similarity": 0.773,
+  "source": "constraint_en",
+  "query": "???More people have died from knowing Hillary?? than coronavirus",
+  "match": "\"More people have died from knowing Hillary\" than coronavirus",
+  "rating": "Pants on Fire",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.70-0.85",
+  "similarity": 0.722,
+  "source": "constraint_en",
+  "query": "\"Colloidal silver can cure COVID-19.\"",
+  "match": "colloidal silver can be used to treat COVID-19",
+  "rating": "Mostly False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.70-0.85",
+  "similarity": 0.702,
+  "source": "constraint_en",
+  "query": "Office Memorandum of the Indian Ministry of Health and Family Welfare declaring holidays to the states of Maharashtra, Gujarat, Uttar Pradesh and Sikkim in the wake of COVID-19",
+  "match": "Office Memorandum of Ministry of Health & Family Welfare declaring holidays",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.85-1.01",
+  "similarity": 0.863,
+  "source": "constraint_en",
+  "query": "Claim that \"there is no\" COVID-19 virus",
+  "match": "Says \"there is no\" COVID-19 virus",
+  "rating": "Pants on Fire",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.85-1.01",
+  "similarity": 0.885,
+  "source": "constraint_en",
+  "query": "If you've gotten flu shots in the past 10 years, you will test positive for the Wuhan strain of Covid-19",
+  "match": "\"If you've gotten flu shots during the past ten years, you will test positive for the Wuhan strain of the Covid-19 flu.\"",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.85-1.01",
+  "similarity": 0.99,
+  "source": "constraint_en",
+  "query": "COVID-19 testing could be done with mouth swabs, so maybe deeper swabbing is \"implanting something.\"",
+  "match": "Says COVID-19 testing could be done with mouth swabs, so maybe deeper swabbing is \"implanting something.\"",
+  "rating": "Mostly False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.85-1.01",
+  "similarity": 0.956,
+  "source": "constraint_en",
+  "query": "Chicken infected from coronavirus found In Bangalore",
+  "match": "Chicken infected with Coronavirus was found in Bangalore",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.85-1.01",
+  "similarity": 0.989,
+  "source": "constraint_en",
+  "query": "President Donald Trump is selling coronavirus-themed commemorative coins through the White House Gift Shop",
+  "match": "Says President Donald Trump is selling coronavirus-themed commemorative coins through the White House Gift Shop",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.85-1.01",
+  "similarity": 0.884,
+  "source": "constraint_en",
+  "query": "Coronavirus does spreads through frozen food",
+  "match": "Coronavirus can spread through frozen food",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "en 0.85-1.01",
+  "similarity": 0.969,
+  "source": "constraint_en",
+  "query": "Authorities have identified that the international chemical-warfare terrorist 'Samuel Whitcomb Hyde' is behind the deadly China 'coronavirus.'\"",
+  "match": "\"[A]uthorities have identified that the international chemical-warfare terrorist 'Samuel Whitcomb Hyde' is behind the deadly China 'coronavirus.'\"",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "hi 0.30-0.40",
+  "similarity": 0.317,
+  "source": "bsakash_real",
+  "query": "अब अरुणाचल में 4.5 किमी अंदर घुसकर चीन ने बसा लिया गांव, सेटेलाइट तस्वीर ने मचाया हड़कंप",
+  "match": "सेना ने अरुणाचल प्रदेश में चीनी सैनिकों को बंधक बना लिया था",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.30-0.40",
+  "similarity": 0.347,
+  "source": "constraint_hi",
+  "query": "केन्द्रीय जल शक्ति मंत्री ने जल जीवन मिशन के कार्यान्वयन पर अरुणाचल प्रदेश के मुख्यमंत्री के साथ विचार विमर्श किया अरुणाचल प्रदेश की 2023 तक 100 प्रतिशत कवरेज हासिल करने की योजना विवरण",
+  "match": "अरुणाचल प्रदेश में बांस से बने एयरपोर्ट का वीडियो",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.30-0.40",
+  "similarity": 0.345,
+  "source": "constraint_hi",
+  "query": "भारत की जीडीपी 23.9 फ़ीसदी गिरी, लॉकडाउन का असर",
+  "match": "असम में की गई है लॉकडाउन की घोषणा,",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.30-0.40",
+  "similarity": 0.31,
+  "source": "bsakash_real",
+  "query": "नये संसद भवन पर खर्च होंगे 971 करोड़, जानें किन मायनों में अलग है ये बिल्डिंग",
+  "match": "ये बिल्डिंग तुर्की में आये भूकंप के समय ढह गया",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.30-0.40",
+  "similarity": 0.383,
+  "source": "bsakash_real",
+  "query": "दिल्ली के लोगों को फ्री में लगेगी कोरोना वैक्सीन, मनीष सिसोदिया ने बजट में क्या-क्या ऐलान किया?",
+  "match": "मनीष सिसोदिया ने कहा AAP कराती है देश में दंगे",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.30-0.40",
+  "similarity": 0.384,
+  "source": "bsakash_real",
+  "query": "वायुसेना दिवस : बालाकोट में एयर स्ट्राइक करने वाले वॉरियर्स को सम्मानित किया गया",
+  "match": "IAF ने बालाकोट एयरस्ट्राइक को लेकर पाकिस्तान का मजाक उड़ाया",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.30-0.40",
+  "similarity": 0.359,
+  "source": "bsakash_real",
+  "query": "योगी आदित्यनाथ का केजरीवाल सरकार पर वार- कोरोना से दिल्ली की स्थिति धारावी जैसी हो गई थी",
+  "match": "गृह मंत्री अमित शाह ने यह पत्र उत्तर प्रदेश के मुख्यमंत्री योगी आदित्यनाथ को लिखा है, जिसमें उन्होंने कोरोना वायरस महामारी की स्थिति संभालने के लिये मुख्यमंत्री आदित्यनाथ की तारीफ की है",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.40-0.50",
+  "similarity": 0.403,
+  "source": "bsakash_real",
+  "query": "सिंघु बॉर्डर पर पहुंचे किसानों का समर्थन करने पहुंचे एक्टर दिलजीत दोसांझ, सरकार से की ये अपील",
+  "match": "ऋतिक रोशन किसानों के समर्थन में किसान आंदोलन स्थल पहुंचे",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.40-0.50",
+  "similarity": 0.472,
+  "source": "constraint_hi",
+  "query": "वायरल की गयी फोटो पे लिखा है की राहुल गाँधी के प्रधान मंत्री बनने तक उधारी बंद",
+  "match": "जिस चाय के स्टॉल पर राहुल गांधी पहुंचे वहां बोर्ड पर लिखा था \"राहुल गांधी के प्रधानमंत्री बनने तक उधारी बंद''",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "hi 0.40-0.50",
+  "similarity": 0.476,
+  "source": "bsakash_real",
+  "query": "वाराणसी : भव्य गंगा आरती में परिवार के साथ शामिल हुए राष्ट्रपति, काशी विश्वनाथ मंदिर में भी की पूजा",
+  "match": "नव पुनर्निर्मित काशी विश्वनाथ मंदिर, वाराणसी",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.40-0.50",
+  "similarity": 0.408,
+  "source": "constraint_hi",
+  "query": "लिस का सिपाही एक लड़के को लाठी से पीटता",
+  "match": "दिल्ली पुलिस के सिपाही के साथ मारपीट",
+  "rating": "झूठ",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.40-0.50",
+  "similarity": 0.447,
+  "source": "constraint_hi",
+  "query": "सुशांत सिंह राजपूत केस में अब एक नया मोड़ आया है SushantSinghRajputDeathCase",
+  "match": "राहुल गांधी ने सुशांत सिंह राजपूत को क्रिकेटर कहा",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.40-0.50",
+  "similarity": 0.418,
+  "source": "constraint_hi",
+  "query": "न्यूजीलैंड के ऑलराउंडर जिमी नीशम ने एक पाकिस्तानी फैन की बोलती बंद कर दी",
+  "match": "न्यूजीलैंड के क्रिकेटर रचिन रविंद्र का आईफोन पाकिस्तान में चोरी",
+  "rating": "झूठ",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.40-0.50",
+  "similarity": 0.427,
+  "source": "bsakash_real",
+  "query": "लाल किले में सुरक्षाबलों पर डंडों-तलवार से प्रदर्शनकारियों ने किया था हमला; देखें खौफनाक Video",
+  "match": "केरल में प्रदर्शनकारियों ने लाठी डंडे लेकर हिंसक प्रदर्शन किया",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.50-0.60",
+  "similarity": 0.504,
+  "source": "constraint_hi",
+  "query": "ALERT: भारत में 36 लाख से ज़्यादा हुए कोरोना मामले, 65 हज़ार से ज़्यादा मौतें",
+  "match": "आई-फ्लू कोरोना से भी ज़्यादा खतरनाक है",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.50-0.60",
+  "similarity": 0.537,
+  "source": "constraint_hi",
+  "query": "मध्यप्रदेश मुख्यमंत्री जी के 2 रूप",
+  "match": "ये नेता मध्य प्रदेश के नये मुख्यमंत्री मोहन यादव है",
+  "rating": "False",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.50-0.60",
+  "similarity": 0.592,
+  "source": "bsakash_real",
+  "query": "जम्मू कश्मीर में लश्कर के 3 आतंकी गिरफ्तार, DDC चुनाव जीते उम्मीदवारों पर हमला करने की कोशिश में थे",
+  "match": "जम्मू कश्मीर में आतंकी हमला",
+  "rating": "भ्रामक",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.50-0.60",
+  "similarity": 0.508,
+  "source": "bsakash_real",
+  "query": "नीतीश कुमार 7वीं बार बिहार के मुख्यमंत्री बने, तार किशोर - रेणु देवी ने डिप्टी सीएम पद की शपथ ली",
+  "match": "बिहार के मुख्यमंत्री नीतीश कुमार थप्पड़ मारा गया",
+  "rating": "भ्रामक",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.50-0.60",
+  "similarity": 0.504,
+  "source": "constraint_hi",
+  "query": "5 अगस्त को जब अयोध्या में बनने जा रहे राम मंदिर की नींव रखी जा रही थी। उस समय भारत के प्रधानमंत्री के अलावा यूके के प्रधानमंत्री बोरिस जॉनसन ने भी राम के प्रति अपनी श्रद्धा दिखाते हुए यूके में ही राम ",
+  "match": "यूनाइटेड किंगडम के प्रधानमंत्री बोरिस जॉनसन ने 5 अगस्त को अपने निवास पर भगवान श्री राम का अभिषेक किया था",
+  "rating": "False",
+  "judgement": "same"
+ },
+ {
+  "band": "hi 0.50-0.60",
+  "similarity": 0.594,
+  "source": "bsakash_real",
+  "query": "भारत बायोटेक की कोरोना वैक्सीन के पहले चरण का ट्रायल सफल, मरीजों पर हुआ ऐसा असर",
+  "match": "क्या भारत बायोटेक के VP ने कोरोना वायरस वैक्सीन का क्लीनिकल ट्रायल लिया?",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.50-0.60",
+  "similarity": 0.547,
+  "source": "constraint_hi",
+  "query": "ElectionCommission का एलान, तय समय पर होगा बिहार विधानसभा चुनाव की रिपोर्ट",
+  "match": "बिहार विधानसभा चुनाव की तारीख का एलान हो गया",
+  "rating": "झूठ",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.60-0.70",
+  "similarity": 0.647,
+  "source": "bsakash_real",
+  "query": "भारत ने पाकिस्तान को दिखाई औकात: जवाबी कार्रवाई में 11 सैनिक मारे गए, PAK ने भारतीय राजनयिक को समन भेजा",
+  "match": "भारतीय सेना की जवाबी कार्रवाई में कम से कम 12 पाकिस्तानी सैनिक मारे गए",
+  "rating": "भ्रामक",
+  "judgement": "same_event"
+ },
+ {
+  "band": "hi 0.60-0.70",
+  "similarity": 0.62,
+  "source": "bsakash_real",
+  "query": "जम्मू कश्मीर के पंपोर बाईपास पर आतंकी हमले में CRPF के 2 जवान शहीद, 3 घायल",
+  "match": "जम्मू कश्मीर में आतंकी हमला",
+  "rating": "भ्रामक",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.60-0.70",
+  "similarity": 0.603,
+  "source": "constraint_hi",
+  "query": "लखनऊ के कई परीक्षा केंद्रों में JEE मेंस की परीक्षा रद्द कर दी गई है",
+  "match": "CLAT 2020 की परीक्षा टाल दी गई है",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.60-0.70",
+  "similarity": 0.672,
+  "source": "bsakash_real",
+  "query": "गेस्ट हाउस से निकले राहुल-प्रियंका गांधी वाड्रा, दिल्ली के लिए हुए रवाना, पुलिस ने लिया था हिरासत में",
+  "match": "दिल्ली पुलिस ने प्रियंका गांधी को हिरासत में लिया",
+  "rating": "भ्रामक",
+  "judgement": "same_event"
+ },
+ {
+  "band": "hi 0.60-0.70",
+  "similarity": 0.688,
+  "source": "constraint_hi",
+  "query": "रतन टाटा - '2020 जीवित रहने का साल है, लाभ हानि की चिंता न करें।'",
+  "match": "रतन टाटा ने कहा 2020 में लाभ-हानि की चिंता न करें",
+  "rating": "FALSE",
+  "judgement": "same"
+ },
+ {
+  "band": "hi 0.60-0.70",
+  "similarity": 0.607,
+  "source": "bsakash_real",
+  "query": "स्प्रे से मिलेगी कोरोना को मात! भारत बायोटेक ने शुरू किया इंट्रानेसल वैक्सीन का ट्रायल",
+  "match": "क्या भारत बायोटेक के VP ने कोरोना वायरस वैक्सीन का क्लीनिकल ट्रायल लिया?",
+  "rating": "FALSE",
+  "judgement": "different"
+ },
+ {
+  "band": "hi 0.70-0.85",
+  "similarity": 0.758,
+  "source": "constraint_hi",
+  "query": "किसानों का करजा माफ किया तो किसानों की आदत खराब हो जायेगी भाईयों आप भी देखो | कि किसान का कर्ज़ा माफ़ नहीं करना चाहिए...कि अगर किसान का कर्ज़ा माफ़ किया तो किसान को..किसान की आदत ख़राब हो जाएगी",
+  "match": "किसान का कर्ज़ा माफ नहीं करना चाहिए क्योंकि अगर कर्ज़ा माफ किया तो किसान की आदत खराब हो जाएगी",
+  "rating": "Missing Context",
+  "judgement": "same"
+ },
+ {
+  "band": "hi 0.70-0.85",
+  "similarity": 0.749,
+  "source": "constraint_hi",
+  "query": "पतंजलि की कोरोनिल दवा को आयुष मंत्रालय की अनुमति मिल गई है",
+  "match": "केंद्रीय आयुष मंत्रालय के तरफ से पतंजलि को कोरोना के इलाज वाली दवा बेचने की अनुमति मिल गई",
+  "rating": "False",
+  "judgement": "same"
+ }
+]

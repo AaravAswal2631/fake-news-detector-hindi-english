@@ -61,3 +61,32 @@ def is_hindi(text: str) -> bool:
         if word in _MARATHI_WORDS or word in _NEPALI_WORDS or word.endswith(_MARATHI_ENDINGS):
             return False
     return True
+
+
+# Hindi written in Latin letters ("Hinglish"). The models were never trained on it, so the app must
+# recognise it and say so instead of treating it as English. Only words that are not ordinary English words.
+HINGLISH_WORDS = frozenset(
+    "hai hain nahi nahin kya yeh woh aur bhi hua hui liye isse usse tarah puri pura farzi jhooth jhoot sach mat karo kar kiya "
+    "gaya gayi wala wali raha rahi rahe tha thi koi kuch sab apne unka uska mein hota hoti hote ho ko ke ka ki se".split()
+)
+
+
+def is_romanised_hindi(text: str) -> bool:
+    """True for Hindi typed in Latin letters: at least 3 Hinglish words, or 2 making up a third of the words."""
+    words = _LATIN_WORD.findall(text.casefold())
+    hits = sum(w in HINGLISH_WORDS for w in words)
+    return script_shares(text)["latin"] >= 0.9 and (hits >= 3 or (hits >= 2 and hits * 3 >= len(words)))
+
+
+def detect_language(text: str) -> str:
+    """"hi", "en", "hinglish" (romanised Hindi), "other" (any other language or script) or "empty"."""
+    if not text or not text.strip():
+        return "empty"
+    shares = script_shares(text)
+    if shares["devanagari"] >= 0.5:
+        return "hi" if is_hindi(text) else "other"
+    if shares["latin"] >= 0.9:
+        if is_romanised_hindi(text):
+            return "hinglish"
+        return "en" if is_english(text) else "other"
+    return "other"

@@ -30,3 +30,8 @@ training:
   eval_batch_size: 64
   seeds: [42, 43, 44]       # each model is trained once per seed; we report mean and spread
   outside_isot_words: 60    # ISOT articles are long; use their opening, as for the classical models
+
+app:                        # what the demo uses (the choices are explained in docs/stage6_findings.md)
+  run: muril_seed44         # MuRIL run with the highest validation macro-F1 (0.9477)
+  tau: 0.99                 # below this confidence the app says "Uncertain" (chosen after seeing LIAR2; see Stage 5)
+  max_words: 150            # training texts had at most 150 words; longer input is cut

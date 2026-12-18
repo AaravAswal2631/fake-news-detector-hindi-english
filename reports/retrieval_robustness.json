@@ -1,0 +1,6 @@
+{
+  "n": 500,
+  "top1_found_after_deleting_0pc_of_words": 1.0,
+  "top1_found_after_deleting_20pc_of_words": 0.996,
+  "top1_found_after_deleting_40pc_of_words": 0.968
+}

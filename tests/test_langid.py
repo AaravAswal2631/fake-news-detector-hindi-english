@@ -55,3 +55,21 @@ def test_hindi_accepted(text: str) -> None:
 @pytest.mark.parametrize("text", NOT_HINDI)
 def test_marathi_nepali_and_romanised_rejected_as_hindi(text: str) -> None:
     assert not is_hindi(text)
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("The council approved the budget on Monday", "en"),
+    ("दिल्ली में आज बारिश हुई", "hi"),
+    ("Yeh video puri tarah se farzi hai, isse share mat karo", "hinglish"),
+    ("Delhi me aaj barish hui hai aur sab log ghar pe hain", "hinglish"),
+    ("पंजाबचे सुपुत्र धर्मेंद्र यांनी या नश्वर जगाचा निरोप घेतला", "other"),
+    ("El gobierno dijo que la ley fue aprobada por el congreso", "other"),
+    ("今日は雨です", "other"),
+    ("12345 67890", "other"),
+    ("", "empty"),
+    ("   \n ", "empty"),
+    ("Modi says India will host the summit, ke liye", "en"),     # one stray Hindi word is not Hinglish
+])
+def test_detect_language(text: str, expected: str) -> None:
+    from fnd.langid import detect_language
+    assert detect_language(text) == expected

@@ -5,7 +5,7 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 > This system estimates whether text resembles known misinformation.
 > It does **not** establish whether a claim is true.
 
-**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) Stage 4 (MuRIL, XLM-R, leave-one-source-out) and Stage 5 (robustness checks) complete.
+**Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) Stage 4 (MuRIL, XLM-R, leave-one-source-out) Stage 5 (robustness checks) and Stage 6 (predictor, explanations, similar-claim search) complete.
 
 ## Setup (Windows, Python 3.12)
 
@@ -81,3 +81,14 @@ Results and limits: [docs/transformer_findings.md](docs/transformer_findings.md)
 ```
 
 Results and what they mean: [docs/stage5_findings.md](docs/stage5_findings.md).
+
+## Predictor, explanations and similar fact-checked claims (Stage 6)
+
+```powershell
+.\.venv\Scripts\python.exe -I -m fnd.retrieval build
+.\.venv\Scripts\python.exe -I -m fnd.retrieval search "Drinking hot water cures coronavirus"
+.\.venv\Scripts\python.exe -I -m fnd.explain
+```
+
+Results, the hand-judged precision of the search, and what they mean: [docs/stage6_findings.md](docs/stage6_findings.md).
+The predictor (`fnd.predict.Detector`) runs on a CPU as well (about 0.03 s per text).
