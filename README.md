@@ -7,6 +7,13 @@ Minor project, B.Tech CSE (AI/ML), SRM IST.
 
 **Status:** Stage 0 (setup), Stage 1 (data audit) and Stage 2 (cleaning and splits) Stage 3 (classical baselines) Stage 4 (MuRIL, XLM-R, leave-one-source-out) Stage 5 (robustness checks) Stage 6 (predictor, explanations, similar-claim search) Stage 7 (website) and Stage 8 (report, slides, viva material) complete.
 
+> **Cloning this repository?** The trained model weights (about 5.9 GB), the downloaded datasets and the search index are **not included**: the dataset licences restrict redistribution and the files are too large for GitHub. The code, tests, saved metrics (`reports/`) and written findings (`docs/`) are included. To rebuild what the website needs, run Setup below, then:
+> 1. `fnd.data.download` and `fnd.build_dataset` (Stages 1 and 2) to get the data.
+> 2. `fnd.train_transformer --model muril --seeds 44` (Stage 4, about 13 minutes on a CUDA GPU) to train the model the website uses.
+> 3. `fnd.retrieval build` (Stage 6) to build the similar-claim index.
+>
+> Without these files the website still opens, but the detector says the model is unavailable.
+
 ## Setup (Windows, Python 3.12)
 
 ```powershell
